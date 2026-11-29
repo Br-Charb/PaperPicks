@@ -111,13 +111,8 @@ function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
             <span>Browse upcoming NFL games and player props. Make your predictions with virtual currency.</span>
           </header>
 
-          <CategoryFilters selected={selectedCategory} onChange={setSelectedCategory} />
+          <CategoryFilters showLegacyTDs={allProps.some(prop => prop.category === 'TDs')} selected={selectedCategory} onChange={setSelectedCategory} />
 
-          <div className="board-toolbar">
-            <button type="button" disabled={state.loading} onClick={() => setRefreshVersion(version => version + 1)}>
-              {state.loading ? 'Refreshing…' : 'Refresh props'}
-            </button>
-          </div>
           {state.notice && <p className="board-state" role="status">{state.notice}</p>}
           {state.error && (
             <div className="board-state board-error" role="alert">

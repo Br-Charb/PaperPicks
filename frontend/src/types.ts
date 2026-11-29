@@ -1,4 +1,4 @@
-export type Category = 'All' | 'Game Outcome' | 'Passing Yards' | 'Rushing Yards' | 'Receiving Yards' | 'TDs'
+export type Category = 'All' | 'Game Outcome' | 'Passing Yards' | 'Rushing Yards' | 'Receiving Yards' | 'TDs' | 'Passing TDs'
 
 export type PickChoice = 'over' | 'under'
 
