@@ -14,6 +14,7 @@ if TYPE_CHECKING:
 class Game(Base):
     __tablename__ = "games"
     __table_args__ = (
+        UniqueConstraint("provider_event_id", name="uq_games_provider_event"),
         UniqueConstraint(
             "away_team", "home_team", "kickoff_at", name="uq_games_matchup_kickoff"
         ),
@@ -25,6 +26,9 @@ class Game(Base):
     )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    provider_event_id: Mapped[str | None] = mapped_column(String(100))
+    home_provider_id: Mapped[str | None] = mapped_column(String(100))
+    away_provider_id: Mapped[str | None] = mapped_column(String(100))
     # Team abbreviations, e.g. "BUF" and "KC"
     away_team: Mapped[str] = mapped_column(String(3), nullable=False)
     home_team: Mapped[str] = mapped_column(String(3), nullable=False)
