@@ -27,6 +27,8 @@ function removeLockedPicks(
   return Object.keys(openPicks).length === Object.keys(picks).length ? picks : openPicks
 }
 
+const MAX_PICKS = 6
+
 interface PropsDashboardProps {
   onNavigate?: (path: string) => void
 }
@@ -94,6 +96,14 @@ function PropsDashboard({ onNavigate }: PropsDashboardProps) {
   function handlePick(propId: string, choice: PickChoice) {
     if (selectedPicks[propId] === choice) {
       removePick(propId)
+      return
+    }
+    if (!selectedPicks[propId] && Object.keys(selectedPicks).length >= MAX_PICKS) {
+      showToast({
+        type: 'warning',
+        title: 'Maximum Picks Reached',
+        message: `You can select up to ${MAX_PICKS} picks per prediction slip.`,
+      })
       return
     }
     setSelectedPicks((current) => ({ ...current, [propId]: choice }))

@@ -22,7 +22,8 @@ if TYPE_CHECKING:
 BET_STATUSES = ("pending", "won", "lost", "cancelled")
 BET_LEG_STATUSES = ("pending", "won", "lost", "cancelled")
 PICK_CHOICES = ("over", "under")
-MULTIPLIERS = (1.0, 1.5, 2.0, 2.6, 4.0, 6.0)
+MAX_PICKS = 6
+MULTIPLIERS = (1.0, 1.5, 2.0, 2.6, 4.0, 6.0, 10.0)
 
 
 def _sql_in_list(values: tuple[str, ...]) -> str:

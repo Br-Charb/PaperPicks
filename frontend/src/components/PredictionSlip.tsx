@@ -13,7 +13,7 @@ interface PredictionSlipProps {
   onNotify: (toast: Omit<ToastMessage, 'id'>) => void
 }
 
-const multipliers = [1, 1.5, 2, 2.6, 4, 6]
+const multipliers = [1, 1.5, 2, 2.6, 4, 6, 10]
 const wagerPresets = [50, 100, 250]
 
 function deduplicateProps(items: PlayerProp[]): PlayerProp[] {
@@ -150,7 +150,7 @@ function PredictionSlip({
     <aside className="prediction-slip" aria-labelledby="slip-heading">
       <div className="slip-heading">
         <h2 id="slip-heading">Prediction Slip</h2>
-        <span>{pickCount} {pickCount === 1 ? 'Pick' : 'Picks'}</span>
+        <span>{pickCount} / 6 {pickCount === 1 ? 'Pick' : 'Picks'}</span>
       </div>
 
       <div className="slip-list">
