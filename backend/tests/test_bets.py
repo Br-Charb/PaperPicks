@@ -330,7 +330,12 @@ def test_settle_prop_bets_rejects_already_settled_prop(test_db_session):
 def test_place_bet_six_picks_uses_10x_and_blocks_seven_picks(client, test_db_session):
     user, headers = _create_user(test_db_session, balance=1000)
     props = [
-        _create_prop(test_db_session, player_name=f"Player {i}", line=50.5 + i)
+        _create_prop(
+            test_db_session,
+            player_name=f"Player {i}",
+            line=50.5 + i,
+            kickoff_offset_hours=24 + i,
+        )
         for i in range(7)
     ]
 

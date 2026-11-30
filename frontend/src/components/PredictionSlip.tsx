@@ -113,19 +113,23 @@ function PredictionSlip({
         /^\d+$/.test(prop.id),
       )
 
-      if (allNumericIds) {
-        const result = await placeBet({
-          wager: parsedWager,
-          legs: uniqueProps.map((prop) => ({
-            prop_id: Number(prop.id),
-            pick: selectedPicks[prop.id],
-          })),
+      if (!allNumericIds) {
+        onNotify({
+          type: 'error',
+          title: 'Backend Props Required',
+          message: 'These are offline demo props. Restart/seed the backend so live database props load before placing a bet.',
         })
-        updateBalance(result.balance)
-      } else {
-        // Fallback for static demo props in data/props.ts
-        updateBalance(user.balance - parsedWager)
+        return
       }
+
+      const result = await placeBet({
+        wager: parsedWager,
+        legs: uniqueProps.map((prop) => ({
+          prop_id: Number(prop.id),
+          pick: selectedPicks[prop.id],
+        })),
+      })
+      updateBalance(result.balance)
 
       onClear()
       onNotify({
