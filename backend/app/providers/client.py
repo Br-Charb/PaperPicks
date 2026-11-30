@@ -51,7 +51,7 @@ class SportsGameOddsClient:
             raise ProviderError("Provider returned an unsuccessful response")
         return result
 
-    def fetch(self, now: datetime, known_ids=(), horizon_days=14, max_events=64):
+    def _check_quota(self, expected_events):
         usage = self.get("account/usage").get("data")
         if not isinstance(usage, dict):
             raise ProviderError("Missing account usage information")
@@ -61,8 +61,12 @@ class SportsGameOddsClient:
             raise ProviderError(
                 "Cannot verify monthly quota; refusing unbounded import"
             )
-        if maximum - used < max_events + len(known_ids) + 100:
+        if maximum - used < expected_events + 100:
             raise ProviderError("Monthly quota reserve reached; import stopped")
+        return usage, used, maximum
+
+    def fetch(self, now: datetime, known_ids=(), horizon_days=14, max_events=64):
+        usage, used, maximum = self._check_quota(max_events + len(known_ids))
         params = {
             "leagueID": "NFL",
             "startsAfter": now.isoformat(),
@@ -119,5 +123,69 @@ class SportsGameOddsClient:
             "monthly_used_before": used,
             "monthly_limit": maximum,
             "event_objects_received": len(events),
+            "requests": self.requests,
+        }
+
+    def fetch_results(self, event_ids):
+        """Fetch specific games, including unfinished/cancelled ones for the parser.
+
+        Missing events are reported, never interpreted as a zero or cancellation.
+        This method only reads the provider and does not access our database.
+        """
+        if isinstance(event_ids, (str, bytes)) or event_ids is None:
+            raise ProviderError("Pass event IDs as a list, even for a single game")
+        ids = list(event_ids)
+        if any(not isinstance(i, str) or not i.strip() or "," in i for i in ids):
+            raise ProviderError("Invalid event ID")
+        ids = sorted(set(ids))
+        if len(ids) > 100:
+            raise ProviderError("Result fetch is limited to 100 unique games per run")
+        if not ids:
+            return {"success": True, "data": []}, {
+                "event_objects_received": 0,
+                "missing_event_ids": [],
+                "requests": 0,
+            }
+
+        usage, used, maximum = self._check_quota(len(ids))
+        events, seen = [], set()
+        for start in range(0, len(ids), 25):
+            batch = set(ids[start : start + 25])
+            params = {
+                "eventIDs": ",".join(sorted(batch)),
+                "oddID": MARKETS,
+                "includeOpposingOdds": "true",
+                "bookmakerID": BOOKMAKER,
+                "limit": 25,
+            }
+            cursors = set()
+            while True:
+                page = self.get("events", params)
+                rows = page.get("data")
+                if not isinstance(rows, list):
+                    raise ProviderError("Missing event list in results response")
+                for row in rows:
+                    event_id = row.get("eventID") if isinstance(row, dict) else None
+                    if not isinstance(event_id, str) or event_id not in batch:
+                        raise ProviderError(
+                            "Unexpected event identity in results response"
+                        )
+                    if event_id in seen:
+                        raise ProviderError("Duplicate event in results response")
+                    seen.add(event_id)
+                    events.append(row)
+                cursor = page.get("nextCursor")
+                if not cursor:
+                    break
+                if not isinstance(cursor, str) or cursor in cursors:
+                    raise ProviderError("Invalid pagination cursor in results response")
+                cursors.add(cursor)
+                params = {**params, "cursor": cursor}
+        return {"success": True, "data": events}, {
+            "tier": usage.get("tier"),
+            "monthly_used_before": used,
+            "monthly_limit": maximum,
+            "event_objects_received": len(events),
+            "missing_event_ids": sorted(set(ids) - seen),
             "requests": self.requests,
         }

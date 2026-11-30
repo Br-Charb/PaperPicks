@@ -1,0 +1,842 @@
+{
+  "success": true,
+  "data": [
+    {
+      "eventID": "YlZBEbhTgV80ZeTIIyqm",
+      "leagueID": "NFL",
+      "type": "match",
+      "status": {
+        "cancelled": false,
+        "ended": true,
+        "finalized": true
+      },
+      "teams": {
+        "home": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "away": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        }
+      },
+      "players": {
+        "DAVID_MONTGOMERY_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "ANDREW_OGLETREE_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "ANTHONY_GOULD_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "ASHTON_DULIN_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "CJ_STROUD_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "DALTON_SCHULTZ_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "DANIEL_JONES_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "DEION_BURKS_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "EMARI_DEMERCADO_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "FOSTER_MOREAU_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "JONATHAN_TAYLOR_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "KAYSHON_BOUTTE_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "LAQUON_TREADWELL_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "NICK_WESTBROOKIKHINE_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "NICO_COLLINS_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "SETH_MCGOWAN_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "TANK_DELL_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "TYLER_WARREN_1_NFL": {
+          "teamID": "INDIANAPOLIS_COLTS_NFL"
+        },
+        "XAVIER_HUTCHINSON_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "JOQUAVIOUS_MARKS_1_NFL": {
+          "teamID": "HOUSTON_TEXANS_NFL"
+        }
+      },
+      "odds": {
+        "points-home-game-sp-home": {
+          "oddID": "points-home-game-sp-home",
+          "statID": "points",
+          "statEntityID": "home",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "home",
+          "scoringSupported": true,
+          "score": 26
+        },
+        "points-away-game-sp-away": {
+          "oddID": "points-away-game-sp-away",
+          "statID": "points",
+          "statEntityID": "away",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "away",
+          "scoringSupported": true,
+          "score": 3
+        },
+        "passing_yards-CJ_STROUD_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-CJ_STROUD_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "score": 194
+        },
+        "passing_yards-DANIEL_JONES_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-DANIEL_JONES_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "DANIEL_JONES_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DANIEL_JONES_1_NFL",
+          "scoringSupported": true,
+          "score": 144
+        },
+        "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "score": 3
+        },
+        "passing_touchdowns-DANIEL_JONES_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-DANIEL_JONES_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "DANIEL_JONES_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DANIEL_JONES_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "rushing_yards-CJ_STROUD_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-CJ_STROUD_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "score": 27
+        },
+        "rushing_yards-DANIEL_JONES_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-DANIEL_JONES_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "DANIEL_JONES_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DANIEL_JONES_1_NFL",
+          "scoringSupported": true,
+          "score": 3
+        },
+        "rushing_yards-JONATHAN_TAYLOR_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JONATHAN_TAYLOR_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JONATHAN_TAYLOR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JONATHAN_TAYLOR_1_NFL",
+          "scoringSupported": true,
+          "score": 21
+        },
+        "rushing_yards-SETH_MCGOWAN_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-SETH_MCGOWAN_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "SETH_MCGOWAN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "SETH_MCGOWAN_1_NFL",
+          "scoringSupported": true,
+          "score": 7
+        },
+        "receiving_yards-JONATHAN_TAYLOR_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JONATHAN_TAYLOR_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JONATHAN_TAYLOR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JONATHAN_TAYLOR_1_NFL",
+          "scoringSupported": true,
+          "score": 6
+        },
+        "receiving_yards-ANTHONY_GOULD_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-ANTHONY_GOULD_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "ANTHONY_GOULD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "ANTHONY_GOULD_1_NFL",
+          "scoringSupported": true,
+          "score": 48
+        },
+        "receiving_yards-DEION_BURKS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DEION_BURKS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DEION_BURKS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DEION_BURKS_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "receiving_yards-LAQUON_TREADWELL_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-LAQUON_TREADWELL_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "LAQUON_TREADWELL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "LAQUON_TREADWELL_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "receiving_yards-TYLER_WARREN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-TYLER_WARREN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "TYLER_WARREN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TYLER_WARREN_1_NFL",
+          "scoringSupported": true,
+          "score": 22
+        },
+        "receiving_yards-NICO_COLLINS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-NICO_COLLINS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "NICO_COLLINS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "NICO_COLLINS_1_NFL",
+          "scoringSupported": true,
+          "score": 58
+        },
+        "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DALTON_SCHULTZ_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DALTON_SCHULTZ_1_NFL",
+          "scoringSupported": true,
+          "score": 11
+        },
+        "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "DAVID_MONTGOMERY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DAVID_MONTGOMERY_1_NFL",
+          "scoringSupported": true,
+          "score": 107
+        },
+        "receiving_yards-SETH_MCGOWAN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-SETH_MCGOWAN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "SETH_MCGOWAN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "SETH_MCGOWAN_1_NFL",
+          "scoringSupported": true,
+          "score": 1
+        },
+        "receiving_yards-ASHTON_DULIN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-ASHTON_DULIN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "ASHTON_DULIN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "ASHTON_DULIN_1_NFL",
+          "scoringSupported": true,
+          "score": 30
+        },
+        "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "KAYSHON_BOUTTE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KAYSHON_BOUTTE_1_NFL",
+          "scoringSupported": true,
+          "score": 40
+        },
+        "receiving_yards-TANK_DELL_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-TANK_DELL_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "TANK_DELL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TANK_DELL_1_NFL",
+          "scoringSupported": true,
+          "score": 27
+        },
+        "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "XAVIER_HUTCHINSON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "XAVIER_HUTCHINSON_1_NFL",
+          "scoringSupported": true,
+          "score": 13
+        },
+        "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JOQUAVIOUS_MARKS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOQUAVIOUS_MARKS_1_NFL",
+          "scoringSupported": true
+        },
+        "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DAVID_MONTGOMERY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DAVID_MONTGOMERY_1_NFL",
+          "scoringSupported": true,
+          "score": 17
+        },
+        "receiving_yards-ANDREW_OGLETREE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-ANDREW_OGLETREE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "ANDREW_OGLETREE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "ANDREW_OGLETREE_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "FOSTER_MOREAU_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "FOSTER_MOREAU_1_NFL",
+          "scoringSupported": true,
+          "score": 8
+        },
+        "rushing_yards-ASHTON_DULIN_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-ASHTON_DULIN_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "ASHTON_DULIN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "ASHTON_DULIN_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "rushing_yards-EMARI_DEMERCADO_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-EMARI_DEMERCADO_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "EMARI_DEMERCADO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "EMARI_DEMERCADO_1_NFL",
+          "scoringSupported": true,
+          "score": 33
+        },
+        "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "EMARI_DEMERCADO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "EMARI_DEMERCADO_1_NFL",
+          "scoringSupported": true,
+          "score": -4
+        },
+        "receiving_yards-NICK_WESTBROOKIKHINE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-NICK_WESTBROOKIKHINE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "NICK_WESTBROOKIKHINE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "NICK_WESTBROOKIKHINE_1_NFL",
+          "scoringSupported": true
+        }
+      }
+    },
+    {
+      "eventID": "6Gfje0CU0lNBNJInVzHW",
+      "leagueID": "NFL",
+      "type": "match",
+      "status": {
+        "cancelled": false,
+        "ended": true,
+        "finalized": true
+      },
+      "teams": {
+        "home": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "away": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        }
+      },
+      "players": {
+        "JALEN_TOLBERT_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "JAYLEN_WRIGHT_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "WILL_KACMAREK_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "JAMES_COOK_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "JOSH_ALLEN_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "OLLIE_GORDON_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "DALTON_KINCAID_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "DJ_MOORE_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "MALIK_WASHINGTON_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "KHALIL_SHAKIR_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "CALEB_DOUGLAS_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "DAWSON_KNOX_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "GREG_DULCICH_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "JACKSON_HAWES_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "KELEKI_LATU_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "KEON_COLEMAN_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "KEVIN_COLEMAN_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        },
+        "RAY_DAVIS_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "TY_JOHNSON_1_NFL": {
+          "teamID": "BUFFALO_BILLS_NFL"
+        },
+        "KYLE_MCCORD_1_NFL": {
+          "teamID": "MIAMI_DOLPHINS_NFL"
+        }
+      },
+      "odds": {
+        "points-away-game-sp-away": {
+          "oddID": "points-away-game-sp-away",
+          "statID": "points",
+          "statEntityID": "away",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "away",
+          "scoringSupported": true,
+          "score": 9
+        },
+        "points-home-game-sp-home": {
+          "oddID": "points-home-game-sp-home",
+          "statID": "points",
+          "statEntityID": "home",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "home",
+          "scoringSupported": true,
+          "score": 26
+        },
+        "passing_yards-JOSH_ALLEN_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-JOSH_ALLEN_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "JOSH_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOSH_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "score": 304
+        },
+        "rushing_yards-JAMES_COOK_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JAMES_COOK_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JAMES_COOK_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JAMES_COOK_1_NFL",
+          "scoringSupported": true,
+          "score": 89
+        },
+        "rushing_yards-OLLIE_GORDON_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-OLLIE_GORDON_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "OLLIE_GORDON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "OLLIE_GORDON_1_NFL",
+          "scoringSupported": true,
+          "score": 69
+        },
+        "passing_yards-KYLE_MCCORD_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-KYLE_MCCORD_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "KYLE_MCCORD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KYLE_MCCORD_1_NFL",
+          "scoringSupported": true,
+          "score": 102
+        },
+        "passing_touchdowns-JOSH_ALLEN_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-JOSH_ALLEN_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "JOSH_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOSH_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "score": 1
+        },
+        "passing_touchdowns-KYLE_MCCORD_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-KYLE_MCCORD_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "KYLE_MCCORD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KYLE_MCCORD_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "receiving_yards-CALEB_DOUGLAS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-CALEB_DOUGLAS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "CALEB_DOUGLAS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CALEB_DOUGLAS_1_NFL",
+          "scoringSupported": true,
+          "score": 30
+        },
+        "receiving_yards-DAWSON_KNOX_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DAWSON_KNOX_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DAWSON_KNOX_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DAWSON_KNOX_1_NFL",
+          "scoringSupported": true,
+          "score": 31
+        },
+        "receiving_yards-DJ_MOORE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DJ_MOORE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DJ_MOORE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DJ_MOORE_1_NFL",
+          "scoringSupported": true,
+          "score": 91
+        },
+        "receiving_yards-GREG_DULCICH_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-GREG_DULCICH_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "GREG_DULCICH_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "GREG_DULCICH_1_NFL",
+          "scoringSupported": true,
+          "score": 12
+        },
+        "receiving_yards-JALEN_TOLBERT_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JALEN_TOLBERT_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JALEN_TOLBERT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JALEN_TOLBERT_1_NFL",
+          "scoringSupported": true,
+          "score": 17
+        },
+        "receiving_yards-JAMES_COOK_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JAMES_COOK_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JAMES_COOK_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JAMES_COOK_1_NFL",
+          "scoringSupported": true,
+          "score": 3
+        },
+        "receiving_yards-KEON_COLEMAN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-KEON_COLEMAN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "KEON_COLEMAN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KEON_COLEMAN_1_NFL",
+          "scoringSupported": true,
+          "score": 17
+        },
+        "receiving_yards-KHALIL_SHAKIR_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-KHALIL_SHAKIR_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "KHALIL_SHAKIR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KHALIL_SHAKIR_1_NFL",
+          "scoringSupported": true,
+          "score": 101
+        },
+        "receiving_yards-MALIK_WASHINGTON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-MALIK_WASHINGTON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "MALIK_WASHINGTON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MALIK_WASHINGTON_1_NFL",
+          "scoringSupported": true,
+          "score": 30
+        },
+        "receiving_yards-OLLIE_GORDON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-OLLIE_GORDON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "OLLIE_GORDON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "OLLIE_GORDON_1_NFL",
+          "scoringSupported": true,
+          "score": -2
+        },
+        "receiving_yards-TY_JOHNSON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-TY_JOHNSON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "TY_JOHNSON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TY_JOHNSON_1_NFL",
+          "scoringSupported": true,
+          "score": 55
+        },
+        "rushing_yards-JAYLEN_WRIGHT_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JAYLEN_WRIGHT_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JAYLEN_WRIGHT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JAYLEN_WRIGHT_1_NFL",
+          "scoringSupported": true,
+          "score": 10
+        },
+        "rushing_yards-JOSH_ALLEN_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JOSH_ALLEN_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JOSH_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOSH_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "rushing_yards-KYLE_MCCORD_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-KYLE_MCCORD_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "KYLE_MCCORD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KYLE_MCCORD_1_NFL",
+          "scoringSupported": true,
+          "score": 9
+        },
+        "rushing_yards-TY_JOHNSON_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-TY_JOHNSON_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "TY_JOHNSON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TY_JOHNSON_1_NFL",
+          "scoringSupported": true,
+          "score": 2
+        },
+        "receiving_yards-DALTON_KINCAID_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DALTON_KINCAID_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DALTON_KINCAID_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DALTON_KINCAID_1_NFL",
+          "scoringSupported": true
+        },
+        "receiving_yards-KELEKI_LATU_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-KELEKI_LATU_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "KELEKI_LATU_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KELEKI_LATU_1_NFL",
+          "scoringSupported": true,
+          "score": 30
+        },
+        "rushing_yards-RAY_DAVIS_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-RAY_DAVIS_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "RAY_DAVIS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "RAY_DAVIS_1_NFL",
+          "scoringSupported": true,
+          "score": 3
+        },
+        "receiving_yards-RAY_DAVIS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-RAY_DAVIS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "RAY_DAVIS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "RAY_DAVIS_1_NFL",
+          "scoringSupported": true,
+          "score": 6
+        },
+        "receiving_yards-WILL_KACMAREK_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-WILL_KACMAREK_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "WILL_KACMAREK_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "WILL_KACMAREK_1_NFL",
+          "scoringSupported": true
+        },
+        "receiving_yards-JAYLEN_WRIGHT_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JAYLEN_WRIGHT_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JAYLEN_WRIGHT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JAYLEN_WRIGHT_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "receiving_yards-KEVIN_COLEMAN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-KEVIN_COLEMAN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "KEVIN_COLEMAN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KEVIN_COLEMAN_1_NFL",
+          "scoringSupported": true,
+          "score": 0
+        },
+        "receiving_yards-JACKSON_HAWES_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JACKSON_HAWES_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JACKSON_HAWES_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JACKSON_HAWES_1_NFL",
+          "scoringSupported": true
+        }
+      }
+    }
+  ]
+}
