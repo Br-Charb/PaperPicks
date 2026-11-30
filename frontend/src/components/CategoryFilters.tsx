@@ -1,16 +1,17 @@
 import { Category } from '../types'
 
-const categories: Category[] = ['All', 'Game Outcome', 'Passing Yards', 'Rushing Yards', 'Receiving Yards', 'TDs']
+const categories: Category[] = ['All', 'Game Outcome', 'Passing Yards', 'Rushing Yards', 'Receiving Yards', 'Passing TDs', 'TDs']
 
 interface CategoryFiltersProps {
+  showLegacyTDs?: boolean
   selected: Category
   onChange: (category: Category) => void
 }
 
-function CategoryFilters({ selected, onChange }: CategoryFiltersProps) {
+function CategoryFilters({ selected, onChange, showLegacyTDs = false }: CategoryFiltersProps) {
   return (
     <div className="category-filters" aria-label="Prop categories">
-      {categories.map((category) => (
+      {categories.filter(category => category !== 'TDs' || showLegacyTDs || selected === 'TDs').map((category) => (
         <button
           className={`filter-button${selected === category ? ' selected' : ''}`}
           type="button"

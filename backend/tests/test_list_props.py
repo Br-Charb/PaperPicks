@@ -240,3 +240,30 @@ def test_list_props_only_includes_props_open_within_the_next_week(
         for prop in game["props"]
     ]
     assert listed_ids == [str(open_prop.id), str(edge_prop.id)]
+
+
+def test_imported_snapshot_reaches_board_and_unavailability_removes_it(
+    member_client, test_db_session, monkeypatch
+):
+    import json
+    from pathlib import Path
+    from app.providers.sportsgameodds import parse_response
+    from app.services.prop_import import import_events
+
+    now = datetime(2026, 11, 28, tzinfo=timezone.utc)
+    freeze_time(monkeypatch, now)
+    payload = json.loads((Path(__file__).parent / "fixtures/sportsgameodds.json").read_text())
+    events, errors = parse_response(payload)
+    assert not errors
+    import_events(test_db_session, events, now)
+    response = member_client.get("/api/props")
+    assert response.status_code == 200
+    props = [p for group in response.json() for game in group["games"] for p in game["props"]]
+    assert len(props) == 22
+    assert sum(p["category"] == "Passing TDs" for p in props) == 4
+    test_db_session.rollback()  # End the GET's read transaction before another import.
+    for event in events:
+        for market in event.markets:
+            market.available = False
+    import_events(test_db_session, events, now)
+    assert member_client.get("/api/props").json() == []

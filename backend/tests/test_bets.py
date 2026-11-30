@@ -326,3 +326,21 @@ def test_settle_prop_bets_rejects_already_settled_prop(test_db_session):
         betting_service.settle_prop_bets(test_db_session, prop.id, actual_value=300.0)
     assert exc_info.value.status_code == 400
 
+
+
+@pytest.mark.parametrize("actual", [7.0, float("nan"), float("inf")])
+def test_push_or_invalid_result_leaves_bet_untouched(test_db_session, actual):
+    user, _ = _create_user(test_db_session, balance=500)
+    prop = _create_prop(test_db_session, stat_category="Game Outcome", line=7.0)
+    bet, _ = betting_service.place_bet(
+        test_db_session, user,
+        BetCreate(wager=100, legs=[BetLegCreate(prop_id=prop.id, pick="over")]),
+    )
+    with pytest.raises(betting_service.HTTPException):
+        betting_service.settle_prop_bets(test_db_session, prop.id, actual_value=actual)
+    test_db_session.refresh(bet)
+    test_db_session.refresh(prop)
+    test_db_session.refresh(user)
+    assert bet.status == "pending"
+    assert prop.status == "published"
+    assert user.balance == 400

@@ -2,6 +2,7 @@ import { PickChoice, PlayerProp, SelectedPicks } from '../types'
 import PickToggle from './PickToggle'
 
 interface PredictionSlipProps {
+  disabled?: boolean
   props: PlayerProp[]
   selectedPicks: SelectedPicks
   onPick: (propId: string, choice: PickChoice) => void
@@ -10,7 +11,7 @@ interface PredictionSlipProps {
 
 const multipliers = [1, 1.5, 2, 2.6, 4, 6]
 
-function PredictionSlip({ props, selectedPicks, onPick, onRemove }: PredictionSlipProps) {
+function PredictionSlip({ disabled = false, props, selectedPicks, onPick, onRemove }: PredictionSlipProps) {
   const pickCount = props.length
   const multiplier = multipliers[Math.min(pickCount, multipliers.length - 1)]
   const payout = Math.round(10000 * multiplier).toLocaleString()
@@ -41,6 +42,7 @@ function PredictionSlip({ props, selectedPicks, onPick, onRemove }: PredictionSl
                 <span>{prop.time}</span>
               </div>
               <PickToggle
+                disabled={disabled}
                 value={selectedPicks[prop.id]}
                 label={`Change pick for ${prop.player}`}
                 onChange={(choice) => onPick(prop.id, choice)}
@@ -54,7 +56,7 @@ function PredictionSlip({ props, selectedPicks, onPick, onRemove }: PredictionSl
         <div><span>Total picks</span><strong>{pickCount}</strong></div>
         <div><span>Potential multiplier</span><strong>{multiplier.toFixed(1)}x</strong></div>
         <div><span>Potential payout</span><strong>{payout}</strong></div>
-        <button type="button" disabled={pickCount === 0}>Place Prediction</button>
+        <button type="button" disabled={disabled || pickCount === 0}>Place Prediction</button>
       </div>
     </aside>
   )
