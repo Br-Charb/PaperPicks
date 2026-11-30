@@ -1,7 +1,7 @@
 from datetime import datetime
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 StatCategory = Literal[
     "Game Outcome",
@@ -9,6 +9,7 @@ StatCategory = Literal[
     "Rushing Yards",
     "Receiving Yards",
     "TDs",
+    "Passing TDs",
 ]
 
 
@@ -26,16 +27,18 @@ class PropCreate(BaseModel):
             raise ValueError("Player name must be between 1 and 100 characters")
         return clean
 
-    @field_validator("line")
-    @classmethod
-    def validate_line(cls, v: float) -> float:
-        # Must end in .5 so results can't tie
+    @model_validator(mode="after")
+    def validate_line(self):
+        v = self.line
         doubled = v * 2
-        if v <= 0 or doubled != int(doubled) or int(doubled) % 2 == 0:
+        if self.stat_category == "Game Outcome":
+            if not 0 <= v <= 100000 or not doubled.is_integer():
+                raise ValueError("Spread margin must be nonnegative in 0.5 increments")
+        elif not 0 < v <= 100000 or not doubled.is_integer() or int(doubled) % 2 == 0:
             raise ValueError(
                 f"Line must be a positive number ending in .5 (e.g. 299.5), got {v:g}"
             )
-        return v
+        return self
 
 
 class PropResponse(BaseModel):

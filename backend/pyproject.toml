@@ -19,6 +19,7 @@ dependencies = [
     "pyjwt>=2.8.0",
     "python-multipart>=0.0.9",
     "tzdata>=2024.1",
+    "alembic>=1.13,<2",
 ]
 
 [project.optional-dependencies]

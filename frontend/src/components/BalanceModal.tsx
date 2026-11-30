@@ -130,39 +130,10 @@ export default function BalanceModal({ isOpen, onClose }: BalanceModalProps) {
         </section>
 
         <section className="balance-modal__section balance-modal__history">
-          <div className="balance-modal__section-header">
-            <h3>Recent Balance Activity</h3>
-            <span className="balance-modal__mock-badge">Live Mockup</span>
-          </div>
-          <ul className="balance-modal__activity-list">
-            <li className="balance-modal__activity-item">
-              <div className="balance-modal__activity-info">
-                <strong>Welcome Bonus</strong>
-                <span>Initial account balance grant</span>
-              </div>
-              <span className="balance-modal__activity-credit">+10,000 PTS</span>
-            </li>
-            {currentBalance > 0 && currentBalance < 10000 && (
-              <li className="balance-modal__activity-item">
-                <div className="balance-modal__activity-info">
-                  <strong>Prediction Slips Placed</strong>
-                  <span>Wager deductions</span>
-                </div>
-                <span className="balance-modal__activity-debit">
-                  -{(10000 - currentBalance).toLocaleString()} PTS
-                </span>
-              </li>
-            )}
-            {canRestore && (
-              <li className="balance-modal__activity-item balance-modal__activity-item--zero">
-                <div className="balance-modal__activity-info">
-                  <strong>Zero Balance Reached</strong>
-                  <span>Eligible for 1,000 reload</span>
-                </div>
-                <span className="balance-modal__activity-zero">0 PTS</span>
-              </li>
-            )}
-          </ul>
+          <h3>Recent Balance Activity</h3>
+          <p className="balance-modal__description">
+            Balance activity history is not available yet.
+          </p>
         </section>
       </div>
     </div>

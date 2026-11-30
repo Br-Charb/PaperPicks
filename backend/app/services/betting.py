@@ -1,4 +1,5 @@
 from datetime import datetime, timezone
+from math import isfinite
 
 from fastapi import HTTPException, status
 from sqlalchemy.orm import Session, joinedload
@@ -156,6 +157,23 @@ def settle_prop_bets(
     actual_value: float,
     now: datetime | None = None,
 ) -> list[Bet]:
+    if not isfinite(actual_value):
+        raise HTTPException(status_code=400, detail="Result must be a finite number.")
+    # Push payout policy will be implemented with automated settlement. Until then,
+    # never turn equality into a loss or partially settle the prop.
+    if (
+        db.query(BetLeg.id)
+        .filter(
+            BetLeg.prop_id == prop_id,
+            BetLeg.status == "pending",
+            BetLeg.line_snapshot == actual_value,
+        )
+        .first()
+    ):
+        raise HTTPException(
+            status_code=409,
+            detail="Push requires settlement support; bets remain pending.",
+        )
     settled_time = now or datetime.now(timezone.utc)
     prop = db.get(Prop, prop_id)
     if prop is None:

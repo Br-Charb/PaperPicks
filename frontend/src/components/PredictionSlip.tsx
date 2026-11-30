@@ -5,6 +5,7 @@ import { PickChoice, PlayerProp, SelectedPicks, ToastMessage } from '../types'
 import PickToggle from './PickToggle'
 
 interface PredictionSlipProps {
+  disabled?: boolean
   props: PlayerProp[]
   selectedPicks: SelectedPicks
   onPick: (propId: string, choice: PickChoice) => void
@@ -28,6 +29,7 @@ function deduplicateProps(items: PlayerProp[]): PlayerProp[] {
 }
 
 function PredictionSlip({
+  disabled = false,
   props,
   selectedPicks,
   onPick,
@@ -183,6 +185,7 @@ function PredictionSlip({
                 <span>{prop.time}</span>
               </div>
               <PickToggle
+                disabled={disabled}
                 value={selectedPicks[prop.id]}
                 label={`Change pick for ${prop.player}`}
                 onChange={(choice) => onPick(prop.id, choice)}
@@ -252,7 +255,7 @@ function PredictionSlip({
         <div><span>Potential multiplier</span><strong>{multiplier.toFixed(1)}x</strong></div>
         <div><span>Potential payout</span><strong>{payout.toLocaleString()} PTS</strong></div>
 
-        <button type="button" disabled={!canSubmit} onClick={handleSubmit}>
+        <button type="button" disabled={disabled || !canSubmit} onClick={handleSubmit}>
           {isSubmitting ? 'Placing Prediction...' : 'Place Prediction'}
         </button>
       </div>

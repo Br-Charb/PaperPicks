@@ -1,17 +1,21 @@
+import type { DateGroup } from '../types'
 import { getAuthHeaders, parseErrorDetail } from './auth'
-import { DateGroup } from '../types'
 
-export async function getAvailableProps(): Promise<DateGroup[]> {
+export async function getAvailableProps(signal?: AbortSignal): Promise<DateGroup[]> {
   const response = await fetch('/api/props', {
-    method: 'GET',
     headers: getAuthHeaders(),
     credentials: 'include',
+    cache: 'no-store',
+    signal,
   })
-
-  const resJson = await response.json().catch(() => null)
+  const data = await response.json().catch(() => null)
   if (!response.ok) {
-    throw new Error(parseErrorDetail(resJson))
+    throw new Error(response.status === 401
+      ? 'Your session has expired. Please sign in again.'
+      : parseErrorDetail(data))
   }
-
-  return resJson as DateGroup[]
+  if (!Array.isArray(data)) {
+    throw new Error('The prop board returned an invalid response. Please try again.')
+  }
+  return data as DateGroup[]
 }

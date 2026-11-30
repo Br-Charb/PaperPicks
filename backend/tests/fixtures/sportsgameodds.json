@@ -1,0 +1,2447 @@
+{
+  "success": true,
+  "data": [
+    {
+      "eventID": "57RRhuEq9kVsyBG5B1oD",
+      "leagueID": "NFL",
+      "type": "match",
+      "status": {
+        "started": false,
+        "cancelled": false,
+        "ended": false,
+        "delayed": false,
+        "startsAt": "2026-11-29T18:00:00.000Z",
+        "finalized": false
+      },
+      "teams": {
+        "home": {
+          "teamID": "HOUSTON_TEXANS_NFL",
+          "names": {
+            "long": "Houston Texans",
+            "short": "HOU"
+          }
+        },
+        "away": {
+          "teamID": "BALTIMORE_RAVENS_NFL",
+          "names": {
+            "long": "Baltimore Ravens",
+            "short": "BAL"
+          }
+        }
+      },
+      "players": {
+        "DAVID_MONTGOMERY_1_NFL": {
+          "name": "David Montgomery",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "JOQUAVIOUS_MARKS_1_NFL": {
+          "name": "Woody Marks",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "MARVIN_HARRISON_JR_1_NFL": {
+          "name": "Marvin Harrison Jr.",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "KAYSHON_BOUTTE_1_NFL": {
+          "name": "Kayshon Boutte",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "CJ_STROUD_1_NFL": {
+          "name": "C.J. Stroud",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "DALTON_SCHULTZ_1_NFL": {
+          "name": "Dalton Schultz",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "DERRICK_HENRY_1_NFL": {
+          "name": "Derrick Henry",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "EMARI_DEMERCADO_1_NFL": {
+          "name": "Emari Demercado",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "FOSTER_MOREAU_1_NFL": {
+          "name": "Foster Moreau",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "JACOBY_BRISSETT_1_NFL": {
+          "name": "Jacoby Brissett",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "JAKOBI_LANE_1_NFL": {
+          "name": "Ja'Kobi Lane",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "JOSH_CUEVAS_1_NFL": {
+          "name": "Josh Cuevas",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "JUSTICE_HILL_1_NFL": {
+          "name": "Justice Hill",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "MARK_ANDREWS_1_NFL": {
+          "name": "Mark Andrews",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "MARLIN_KLEIN_1_NFL": {
+          "name": "Marlin Klein",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "MATTHEW_HIBNER_1_NFL": {
+          "name": "Matt Hibner",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "NICO_COLLINS_1_NFL": {
+          "name": "Nico Collins",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "NIKKO_REMIGIO_1_NFL": {
+          "name": "Nikko Remigio",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "RASHOD_BATEMAN_1_NFL": {
+          "name": "Rashod Bateman",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        },
+        "TANK_DELL_1_NFL": {
+          "name": "Tank Dell",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "XAVIER_HUTCHINSON_1_NFL": {
+          "name": "Xavier Hutchinson",
+          "teamID": "HOUSTON_TEXANS_NFL"
+        },
+        "ZAY_FLOWERS_1_NFL": {
+          "name": "Zay Flowers",
+          "teamID": "BALTIMORE_RAVENS_NFL"
+        }
+      },
+      "odds": {
+        "points-away-game-sp-away": {
+          "oddID": "points-away-game-sp-away",
+          "opposingOddID": "points-home-game-sp-home",
+          "statID": "points",
+          "statEntityID": "away",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "away",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "+6.5"
+            }
+          }
+        },
+        "points-home-game-sp-home": {
+          "oddID": "points-home-game-sp-home",
+          "opposingOddID": "points-away-game-sp-away",
+          "statID": "points",
+          "statEntityID": "home",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "home",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "-6.5"
+            }
+          }
+        },
+        "points-away-1h-sp-away": {
+          "oddID": "points-away-1h-sp-away",
+          "opposingOddID": "points-home-1h-sp-home",
+          "statID": "points",
+          "statEntityID": "away",
+          "periodID": "1h",
+          "betTypeID": "sp",
+          "sideID": "away",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "+3.5"
+            }
+          }
+        },
+        "points-home-1h-sp-home": {
+          "oddID": "points-home-1h-sp-home",
+          "opposingOddID": "points-away-1h-sp-away",
+          "statID": "points",
+          "statEntityID": "home",
+          "periodID": "1h",
+          "betTypeID": "sp",
+          "sideID": "home",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "-3.5"
+            }
+          }
+        },
+        "passing_yards-CJ_STROUD_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-CJ_STROUD_1_NFL-game-ou-over",
+          "opposingOddID": "passing_yards-CJ_STROUD_1_NFL-game-ou-under",
+          "statID": "passing_yards",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "257.5"
+            }
+          }
+        },
+        "passing_yards-CJ_STROUD_1_NFL-game-ou-under": {
+          "oddID": "passing_yards-CJ_STROUD_1_NFL-game-ou-under",
+          "opposingOddID": "passing_yards-CJ_STROUD_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "257.5"
+            }
+          }
+        },
+        "passing_yards-JACOBY_BRISSETT_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-JACOBY_BRISSETT_1_NFL-game-ou-over",
+          "opposingOddID": "passing_yards-JACOBY_BRISSETT_1_NFL-game-ou-under",
+          "statID": "passing_yards",
+          "statEntityID": "JACOBY_BRISSETT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JACOBY_BRISSETT_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "235.5"
+            }
+          }
+        },
+        "passing_yards-JACOBY_BRISSETT_1_NFL-game-ou-under": {
+          "oddID": "passing_yards-JACOBY_BRISSETT_1_NFL-game-ou-under",
+          "opposingOddID": "passing_yards-JACOBY_BRISSETT_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "JACOBY_BRISSETT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JACOBY_BRISSETT_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "235.5"
+            }
+          }
+        },
+        "rushing_yards-CJ_STROUD_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-CJ_STROUD_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-CJ_STROUD_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "11.5"
+            }
+          }
+        },
+        "rushing_yards-CJ_STROUD_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-CJ_STROUD_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-CJ_STROUD_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "11.5"
+            }
+          }
+        },
+        "rushing_yards-JACOBY_BRISSETT_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JACOBY_BRISSETT_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-JACOBY_BRISSETT_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "JACOBY_BRISSETT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JACOBY_BRISSETT_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "3.5"
+            }
+          }
+        },
+        "rushing_yards-JACOBY_BRISSETT_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-JACOBY_BRISSETT_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-JACOBY_BRISSETT_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JACOBY_BRISSETT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JACOBY_BRISSETT_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "3.5"
+            }
+          }
+        },
+        "rushing_yards-DERRICK_HENRY_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-DERRICK_HENRY_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-DERRICK_HENRY_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "DERRICK_HENRY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DERRICK_HENRY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "54.5"
+            }
+          }
+        },
+        "rushing_yards-DERRICK_HENRY_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-DERRICK_HENRY_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-DERRICK_HENRY_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "DERRICK_HENRY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "DERRICK_HENRY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "54.5"
+            }
+          }
+        },
+        "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "DALTON_SCHULTZ_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DALTON_SCHULTZ_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "26.5"
+            }
+          }
+        },
+        "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-DALTON_SCHULTZ_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DALTON_SCHULTZ_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "DALTON_SCHULTZ_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "26.5"
+            }
+          }
+        },
+        "receiving_yards-DERRICK_HENRY_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DERRICK_HENRY_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-DERRICK_HENRY_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "DERRICK_HENRY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DERRICK_HENRY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "8.5"
+            }
+          }
+        },
+        "receiving_yards-DERRICK_HENRY_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-DERRICK_HENRY_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-DERRICK_HENRY_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DERRICK_HENRY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "DERRICK_HENRY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "8.5"
+            }
+          }
+        },
+        "receiving_yards-MARK_ANDREWS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-MARK_ANDREWS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-MARK_ANDREWS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "MARK_ANDREWS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MARK_ANDREWS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "22.5"
+            }
+          }
+        },
+        "receiving_yards-MARK_ANDREWS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-MARK_ANDREWS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-MARK_ANDREWS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "MARK_ANDREWS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "MARK_ANDREWS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "22.5"
+            }
+          }
+        },
+        "receiving_yards-NICO_COLLINS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-NICO_COLLINS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-NICO_COLLINS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "NICO_COLLINS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "NICO_COLLINS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "60.5"
+            }
+          }
+        },
+        "receiving_yards-NICO_COLLINS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-NICO_COLLINS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-NICO_COLLINS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "NICO_COLLINS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "NICO_COLLINS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "60.5"
+            }
+          }
+        },
+        "receiving_yards-ZAY_FLOWERS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-ZAY_FLOWERS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-ZAY_FLOWERS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "ZAY_FLOWERS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "ZAY_FLOWERS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "74.5"
+            }
+          }
+        },
+        "receiving_yards-ZAY_FLOWERS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-ZAY_FLOWERS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-ZAY_FLOWERS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "ZAY_FLOWERS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "ZAY_FLOWERS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "74.5"
+            }
+          }
+        },
+        "receiving_yards-JAKOBI_LANE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JAKOBI_LANE_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-JAKOBI_LANE_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "JAKOBI_LANE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JAKOBI_LANE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "22.5"
+            }
+          }
+        },
+        "receiving_yards-JAKOBI_LANE_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-JAKOBI_LANE_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-JAKOBI_LANE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JAKOBI_LANE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JAKOBI_LANE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "22.5"
+            }
+          }
+        },
+        "receiving_yards-JOSH_CUEVAS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JOSH_CUEVAS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-JOSH_CUEVAS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "JOSH_CUEVAS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOSH_CUEVAS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "11.5"
+            }
+          }
+        },
+        "receiving_yards-JOSH_CUEVAS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-JOSH_CUEVAS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-JOSH_CUEVAS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JOSH_CUEVAS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JOSH_CUEVAS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "11.5"
+            }
+          }
+        },
+        "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "KAYSHON_BOUTTE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "KAYSHON_BOUTTE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:32.295Z",
+              "available": false,
+              "overUnder": "19.5"
+            }
+          }
+        },
+        "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-KAYSHON_BOUTTE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "KAYSHON_BOUTTE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "KAYSHON_BOUTTE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:32.295Z",
+              "available": false,
+              "overUnder": "19.5"
+            }
+          }
+        },
+        "receiving_yards-MATTHEW_HIBNER_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-MATTHEW_HIBNER_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-MATTHEW_HIBNER_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "MATTHEW_HIBNER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MATTHEW_HIBNER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-MATTHEW_HIBNER_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-MATTHEW_HIBNER_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-MATTHEW_HIBNER_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "MATTHEW_HIBNER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "MATTHEW_HIBNER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-RASHOD_BATEMAN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-RASHOD_BATEMAN_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-RASHOD_BATEMAN_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "RASHOD_BATEMAN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "RASHOD_BATEMAN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "32.5"
+            }
+          }
+        },
+        "receiving_yards-RASHOD_BATEMAN_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-RASHOD_BATEMAN_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-RASHOD_BATEMAN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "RASHOD_BATEMAN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "RASHOD_BATEMAN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "32.5"
+            }
+          }
+        },
+        "receiving_yards-TANK_DELL_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-TANK_DELL_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-TANK_DELL_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "TANK_DELL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TANK_DELL_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "33.5"
+            }
+          }
+        },
+        "receiving_yards-TANK_DELL_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-TANK_DELL_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-TANK_DELL_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "TANK_DELL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TANK_DELL_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "33.5"
+            }
+          }
+        },
+        "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "XAVIER_HUTCHINSON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "XAVIER_HUTCHINSON_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "28.5"
+            }
+          }
+        },
+        "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-XAVIER_HUTCHINSON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "XAVIER_HUTCHINSON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "XAVIER_HUTCHINSON_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "28.5"
+            }
+          }
+        },
+        "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-over",
+          "opposingOddID": "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-under",
+          "statID": "passing_touchdowns",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "1.5"
+            }
+          }
+        },
+        "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-under": {
+          "oddID": "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-under",
+          "opposingOddID": "passing_touchdowns-CJ_STROUD_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "CJ_STROUD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CJ_STROUD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "1.5"
+            }
+          }
+        },
+        "passing_touchdowns-JACOBY_BRISSETT_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-JACOBY_BRISSETT_1_NFL-game-ou-over",
+          "opposingOddID": "passing_touchdowns-JACOBY_BRISSETT_1_NFL-game-ou-under",
+          "statID": "passing_touchdowns",
+          "statEntityID": "JACOBY_BRISSETT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JACOBY_BRISSETT_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "1.5"
+            }
+          }
+        },
+        "passing_touchdowns-JACOBY_BRISSETT_1_NFL-game-ou-under": {
+          "oddID": "passing_touchdowns-JACOBY_BRISSETT_1_NFL-game-ou-under",
+          "opposingOddID": "passing_touchdowns-JACOBY_BRISSETT_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "JACOBY_BRISSETT_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JACOBY_BRISSETT_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "1.5"
+            }
+          }
+        },
+        "receiving_yards-MARVIN_HARRISON_JR_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-MARVIN_HARRISON_JR_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-MARVIN_HARRISON_JR_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "MARVIN_HARRISON_JR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MARVIN_HARRISON_JR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "25.5"
+            }
+          }
+        },
+        "receiving_yards-MARVIN_HARRISON_JR_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-MARVIN_HARRISON_JR_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-MARVIN_HARRISON_JR_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "MARVIN_HARRISON_JR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "MARVIN_HARRISON_JR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "25.5"
+            }
+          }
+        },
+        "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "DAVID_MONTGOMERY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DAVID_MONTGOMERY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "6.5"
+            }
+          }
+        },
+        "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DAVID_MONTGOMERY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "DAVID_MONTGOMERY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "6.5"
+            }
+          }
+        },
+        "receiving_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "JOQUAVIOUS_MARKS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOQUAVIOUS_MARKS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "7.5"
+            }
+          }
+        },
+        "receiving_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JOQUAVIOUS_MARKS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JOQUAVIOUS_MARKS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "7.5"
+            }
+          }
+        },
+        "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "DAVID_MONTGOMERY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DAVID_MONTGOMERY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "43.5"
+            }
+          }
+        },
+        "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-DAVID_MONTGOMERY_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "DAVID_MONTGOMERY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "DAVID_MONTGOMERY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "43.5"
+            }
+          }
+        },
+        "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "JOQUAVIOUS_MARKS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOQUAVIOUS_MARKS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "27.5"
+            }
+          }
+        },
+        "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-JOQUAVIOUS_MARKS_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JOQUAVIOUS_MARKS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JOQUAVIOUS_MARKS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "27.5"
+            }
+          }
+        },
+        "receiving_yards-JUSTICE_HILL_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JUSTICE_HILL_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-JUSTICE_HILL_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "JUSTICE_HILL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JUSTICE_HILL_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "17.5"
+            }
+          }
+        },
+        "receiving_yards-JUSTICE_HILL_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-JUSTICE_HILL_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-JUSTICE_HILL_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JUSTICE_HILL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JUSTICE_HILL_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "17.5"
+            }
+          }
+        },
+        "rushing_yards-JUSTICE_HILL_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-JUSTICE_HILL_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-JUSTICE_HILL_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "JUSTICE_HILL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JUSTICE_HILL_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "12.5"
+            }
+          }
+        },
+        "rushing_yards-JUSTICE_HILL_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-JUSTICE_HILL_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-JUSTICE_HILL_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "JUSTICE_HILL_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JUSTICE_HILL_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "12.5"
+            }
+          }
+        },
+        "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "EMARI_DEMERCADO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "EMARI_DEMERCADO_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-EMARI_DEMERCADO_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "EMARI_DEMERCADO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "EMARI_DEMERCADO_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-NIKKO_REMIGIO_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-NIKKO_REMIGIO_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-NIKKO_REMIGIO_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "NIKKO_REMIGIO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "NIKKO_REMIGIO_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-NIKKO_REMIGIO_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-NIKKO_REMIGIO_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-NIKKO_REMIGIO_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "NIKKO_REMIGIO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "NIKKO_REMIGIO_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "FOSTER_MOREAU_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "FOSTER_MOREAU_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-FOSTER_MOREAU_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "FOSTER_MOREAU_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "FOSTER_MOREAU_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-MARLIN_KLEIN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-MARLIN_KLEIN_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-MARLIN_KLEIN_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "MARLIN_KLEIN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MARLIN_KLEIN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-MARLIN_KLEIN_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-MARLIN_KLEIN_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-MARLIN_KLEIN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "MARLIN_KLEIN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "MARLIN_KLEIN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        }
+      }
+    },
+    {
+      "eventID": "ewSulamJJiD0uly56yMe",
+      "leagueID": "NFL",
+      "type": "match",
+      "status": {
+        "started": false,
+        "cancelled": false,
+        "ended": false,
+        "delayed": false,
+        "startsAt": "2026-11-29T18:00:00.000Z",
+        "finalized": false
+      },
+      "teams": {
+        "home": {
+          "teamID": "JACKSONVILLE_JAGUARS_NFL",
+          "names": {
+            "long": "Jacksonville Jaguars",
+            "short": "JAX"
+          }
+        },
+        "away": {
+          "teamID": "TENNESSEE_TITANS_NFL",
+          "names": {
+            "long": "Tennessee Titans",
+            "short": "TEN"
+          }
+        }
+      },
+      "players": {
+        "CARNELL_TATE_1_NFL": {
+          "name": "Carnell Tate",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "AMEER_ABDULLAH_1_NFL": {
+          "name": "Ameer Abdullah",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "BRENTON_STRANGE_1_NFL": {
+          "name": "Brenton Strange",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "BRIAN_THOMAS_1_NFL": {
+          "name": "Brian Thomas Jr.",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "CALVIN_RIDLEY_1_NFL": {
+          "name": "Calvin Ridley",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "CAMERON_WARD_1_NFL": {
+          "name": "Cam Ward",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "CHIMERE_DIKE_1_NFL": {
+          "name": "Chimere Dike",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "CHRIS_RODRIGUEZ_JR_1_NFL": {
+          "name": "Chris Rodriguez Jr.",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "DANIEL_BELLINGER_1_NFL": {
+          "name": "Daniel Bellinger",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "ELIC_AYOMANOR_1_NFL": {
+          "name": "Elic Ayomanor",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "GUNNAR_HELM_1_NFL": {
+          "name": "Gunnar Helm",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "JAKOBI_MEYERS_1_NFL": {
+          "name": "Jakobi Meyers",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "JOSH_CAMERON_1_NFL": {
+          "name": "Josh Cameron",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "LEQUINT_ALLEN_1_NFL": {
+          "name": "LeQuint Allen Jr.",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "NATE_BOERKIRCHER_1_NFL": {
+          "name": "Nate Boerkircher",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "PARKER_WASHINGTON_1_NFL": {
+          "name": "Parker Washington",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "TONY_POLLARD_1_NFL": {
+          "name": "Tony Pollard",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "TRAVIS_HUNTER_1_NFL": {
+          "name": "Travis Hunter",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "TREVOR_LAWRENCE_1_NFL": {
+          "name": "Trevor Lawrence",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        },
+        "XAVIER_RESTREPO_1_NFL": {
+          "name": "Xavier Restrepo",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "MICHAEL_CARTER_1_NFL": {
+          "name": "Michael Carter",
+          "teamID": "TENNESSEE_TITANS_NFL"
+        },
+        "CJ_WILLIAMS_1_NFL": {
+          "name": "CJ Williams",
+          "teamID": "JACKSONVILLE_JAGUARS_NFL"
+        }
+      },
+      "odds": {
+        "points-home-game-sp-home": {
+          "oddID": "points-home-game-sp-home",
+          "opposingOddID": "points-away-game-sp-away",
+          "statID": "points",
+          "statEntityID": "home",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "home",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "-14.5"
+            }
+          }
+        },
+        "points-away-game-sp-away": {
+          "oddID": "points-away-game-sp-away",
+          "opposingOddID": "points-home-game-sp-home",
+          "statID": "points",
+          "statEntityID": "away",
+          "periodID": "game",
+          "betTypeID": "sp",
+          "sideID": "away",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "+14.5"
+            }
+          }
+        },
+        "points-away-1h-sp-away": {
+          "oddID": "points-away-1h-sp-away",
+          "opposingOddID": "points-home-1h-sp-home",
+          "statID": "points",
+          "statEntityID": "away",
+          "periodID": "1h",
+          "betTypeID": "sp",
+          "sideID": "away",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "+8.5"
+            }
+          }
+        },
+        "points-home-1h-sp-home": {
+          "oddID": "points-home-1h-sp-home",
+          "opposingOddID": "points-away-1h-sp-away",
+          "statID": "points",
+          "statEntityID": "home",
+          "periodID": "1h",
+          "betTypeID": "sp",
+          "sideID": "home",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "spread": "-8.5"
+            }
+          }
+        },
+        "passing_yards-CAMERON_WARD_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-CAMERON_WARD_1_NFL-game-ou-over",
+          "opposingOddID": "passing_yards-CAMERON_WARD_1_NFL-game-ou-under",
+          "statID": "passing_yards",
+          "statEntityID": "CAMERON_WARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CAMERON_WARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "215.5"
+            }
+          }
+        },
+        "passing_yards-CAMERON_WARD_1_NFL-game-ou-under": {
+          "oddID": "passing_yards-CAMERON_WARD_1_NFL-game-ou-under",
+          "opposingOddID": "passing_yards-CAMERON_WARD_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "CAMERON_WARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CAMERON_WARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "215.5"
+            }
+          }
+        },
+        "passing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-over": {
+          "oddID": "passing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-over",
+          "opposingOddID": "passing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-under",
+          "statID": "passing_yards",
+          "statEntityID": "TREVOR_LAWRENCE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TREVOR_LAWRENCE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "253.5"
+            }
+          }
+        },
+        "passing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-under": {
+          "oddID": "passing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-under",
+          "opposingOddID": "passing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-over",
+          "statID": "passing_yards",
+          "statEntityID": "TREVOR_LAWRENCE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TREVOR_LAWRENCE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "253.5"
+            }
+          }
+        },
+        "rushing_yards-CAMERON_WARD_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-CAMERON_WARD_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-CAMERON_WARD_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "CAMERON_WARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CAMERON_WARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "7.5"
+            }
+          }
+        },
+        "rushing_yards-CAMERON_WARD_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-CAMERON_WARD_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-CAMERON_WARD_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "CAMERON_WARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CAMERON_WARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "7.5"
+            }
+          }
+        },
+        "rushing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "TREVOR_LAWRENCE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TREVOR_LAWRENCE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "8.5"
+            }
+          }
+        },
+        "rushing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-TREVOR_LAWRENCE_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "TREVOR_LAWRENCE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TREVOR_LAWRENCE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "8.5"
+            }
+          }
+        },
+        "rushing_yards-TONY_POLLARD_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-TONY_POLLARD_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-TONY_POLLARD_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "TONY_POLLARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TONY_POLLARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "52.5"
+            }
+          }
+        },
+        "rushing_yards-TONY_POLLARD_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-TONY_POLLARD_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-TONY_POLLARD_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "TONY_POLLARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TONY_POLLARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "52.5"
+            }
+          }
+        },
+        "receiving_yards-BRENTON_STRANGE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-BRENTON_STRANGE_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-BRENTON_STRANGE_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "BRENTON_STRANGE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "BRENTON_STRANGE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "39.5"
+            }
+          }
+        },
+        "receiving_yards-BRENTON_STRANGE_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-BRENTON_STRANGE_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-BRENTON_STRANGE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "BRENTON_STRANGE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "BRENTON_STRANGE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "39.5"
+            }
+          }
+        },
+        "receiving_yards-CARNELL_TATE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-CARNELL_TATE_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-CARNELL_TATE_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "CARNELL_TATE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CARNELL_TATE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "51.5"
+            }
+          }
+        },
+        "receiving_yards-CARNELL_TATE_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-CARNELL_TATE_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-CARNELL_TATE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "CARNELL_TATE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CARNELL_TATE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "51.5"
+            }
+          }
+        },
+        "receiving_yards-JAKOBI_MEYERS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JAKOBI_MEYERS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-JAKOBI_MEYERS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "JAKOBI_MEYERS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JAKOBI_MEYERS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "68.5"
+            }
+          }
+        },
+        "receiving_yards-JAKOBI_MEYERS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-JAKOBI_MEYERS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-JAKOBI_MEYERS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JAKOBI_MEYERS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JAKOBI_MEYERS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "68.5"
+            }
+          }
+        },
+        "receiving_yards-PARKER_WASHINGTON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-PARKER_WASHINGTON_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-PARKER_WASHINGTON_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "PARKER_WASHINGTON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "PARKER_WASHINGTON_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:32.295Z",
+              "available": false,
+              "overUnder": "68.5"
+            }
+          }
+        },
+        "receiving_yards-PARKER_WASHINGTON_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-PARKER_WASHINGTON_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-PARKER_WASHINGTON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "PARKER_WASHINGTON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "PARKER_WASHINGTON_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:32.295Z",
+              "available": false,
+              "overUnder": "68.5"
+            }
+          }
+        },
+        "receiving_yards-BRIAN_THOMAS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-BRIAN_THOMAS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-BRIAN_THOMAS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "BRIAN_THOMAS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "BRIAN_THOMAS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "29.5"
+            }
+          }
+        },
+        "receiving_yards-BRIAN_THOMAS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-BRIAN_THOMAS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-BRIAN_THOMAS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "BRIAN_THOMAS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "BRIAN_THOMAS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "29.5"
+            }
+          }
+        },
+        "receiving_yards-CHIMERE_DIKE_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-CHIMERE_DIKE_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-CHIMERE_DIKE_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "CHIMERE_DIKE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CHIMERE_DIKE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "29.5"
+            }
+          }
+        },
+        "receiving_yards-CHIMERE_DIKE_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-CHIMERE_DIKE_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-CHIMERE_DIKE_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "CHIMERE_DIKE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CHIMERE_DIKE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "29.5"
+            }
+          }
+        },
+        "receiving_yards-ELIC_AYOMANOR_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-ELIC_AYOMANOR_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-ELIC_AYOMANOR_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "ELIC_AYOMANOR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "ELIC_AYOMANOR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "25.5"
+            }
+          }
+        },
+        "receiving_yards-ELIC_AYOMANOR_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-ELIC_AYOMANOR_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-ELIC_AYOMANOR_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "ELIC_AYOMANOR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "ELIC_AYOMANOR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "25.5"
+            }
+          }
+        },
+        "receiving_yards-GUNNAR_HELM_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-GUNNAR_HELM_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-GUNNAR_HELM_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "GUNNAR_HELM_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "GUNNAR_HELM_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "21.5"
+            }
+          }
+        },
+        "receiving_yards-GUNNAR_HELM_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-GUNNAR_HELM_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-GUNNAR_HELM_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "GUNNAR_HELM_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "GUNNAR_HELM_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "21.5"
+            }
+          }
+        },
+        "receiving_yards-JOSH_CAMERON_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-JOSH_CAMERON_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-JOSH_CAMERON_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "JOSH_CAMERON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "JOSH_CAMERON_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "43.5"
+            }
+          }
+        },
+        "receiving_yards-JOSH_CAMERON_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-JOSH_CAMERON_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-JOSH_CAMERON_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "JOSH_CAMERON_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "JOSH_CAMERON_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "43.5"
+            }
+          }
+        },
+        "receiving_yards-MICHAEL_CARTER_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-MICHAEL_CARTER_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-MICHAEL_CARTER_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "MICHAEL_CARTER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MICHAEL_CARTER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-MICHAEL_CARTER_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-MICHAEL_CARTER_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-MICHAEL_CARTER_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "MICHAEL_CARTER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "MICHAEL_CARTER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-NATE_BOERKIRCHER_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-NATE_BOERKIRCHER_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-NATE_BOERKIRCHER_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "NATE_BOERKIRCHER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "NATE_BOERKIRCHER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "10.5"
+            }
+          }
+        },
+        "receiving_yards-NATE_BOERKIRCHER_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-NATE_BOERKIRCHER_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-NATE_BOERKIRCHER_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "NATE_BOERKIRCHER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "NATE_BOERKIRCHER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "10.5"
+            }
+          }
+        },
+        "receiving_yards-TONY_POLLARD_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-TONY_POLLARD_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-TONY_POLLARD_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "TONY_POLLARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TONY_POLLARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "16.5"
+            }
+          }
+        },
+        "receiving_yards-TONY_POLLARD_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-TONY_POLLARD_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-TONY_POLLARD_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "TONY_POLLARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TONY_POLLARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "16.5"
+            }
+          }
+        },
+        "receiving_yards-TRAVIS_HUNTER_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-TRAVIS_HUNTER_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-TRAVIS_HUNTER_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "TRAVIS_HUNTER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TRAVIS_HUNTER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "12.5"
+            }
+          }
+        },
+        "receiving_yards-TRAVIS_HUNTER_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-TRAVIS_HUNTER_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-TRAVIS_HUNTER_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "TRAVIS_HUNTER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TRAVIS_HUNTER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "12.5"
+            }
+          }
+        },
+        "rushing_yards-MICHAEL_CARTER_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-MICHAEL_CARTER_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-MICHAEL_CARTER_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "MICHAEL_CARTER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "MICHAEL_CARTER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "rushing_yards-MICHAEL_CARTER_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-MICHAEL_CARTER_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-MICHAEL_CARTER_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "MICHAEL_CARTER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "MICHAEL_CARTER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "passing_touchdowns-CAMERON_WARD_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-CAMERON_WARD_1_NFL-game-ou-over",
+          "opposingOddID": "passing_touchdowns-CAMERON_WARD_1_NFL-game-ou-under",
+          "statID": "passing_touchdowns",
+          "statEntityID": "CAMERON_WARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CAMERON_WARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "0.5"
+            }
+          }
+        },
+        "passing_touchdowns-CAMERON_WARD_1_NFL-game-ou-under": {
+          "oddID": "passing_touchdowns-CAMERON_WARD_1_NFL-game-ou-under",
+          "opposingOddID": "passing_touchdowns-CAMERON_WARD_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "CAMERON_WARD_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CAMERON_WARD_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "0.5"
+            }
+          }
+        },
+        "passing_touchdowns-TREVOR_LAWRENCE_1_NFL-game-ou-over": {
+          "oddID": "passing_touchdowns-TREVOR_LAWRENCE_1_NFL-game-ou-over",
+          "opposingOddID": "passing_touchdowns-TREVOR_LAWRENCE_1_NFL-game-ou-under",
+          "statID": "passing_touchdowns",
+          "statEntityID": "TREVOR_LAWRENCE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "TREVOR_LAWRENCE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "2.5"
+            }
+          }
+        },
+        "passing_touchdowns-TREVOR_LAWRENCE_1_NFL-game-ou-under": {
+          "oddID": "passing_touchdowns-TREVOR_LAWRENCE_1_NFL-game-ou-under",
+          "opposingOddID": "passing_touchdowns-TREVOR_LAWRENCE_1_NFL-game-ou-over",
+          "statID": "passing_touchdowns",
+          "statEntityID": "TREVOR_LAWRENCE_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "TREVOR_LAWRENCE_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "2.5"
+            }
+          }
+        },
+        "receiving_yards-CALVIN_RIDLEY_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-CALVIN_RIDLEY_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-CALVIN_RIDLEY_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "CALVIN_RIDLEY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CALVIN_RIDLEY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "13.5"
+            }
+          }
+        },
+        "receiving_yards-CALVIN_RIDLEY_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-CALVIN_RIDLEY_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-CALVIN_RIDLEY_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "CALVIN_RIDLEY_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CALVIN_RIDLEY_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "13.5"
+            }
+          }
+        },
+        "receiving_yards-DANIEL_BELLINGER_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-DANIEL_BELLINGER_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-DANIEL_BELLINGER_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "DANIEL_BELLINGER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "DANIEL_BELLINGER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "6.5"
+            }
+          }
+        },
+        "receiving_yards-DANIEL_BELLINGER_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-DANIEL_BELLINGER_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-DANIEL_BELLINGER_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "DANIEL_BELLINGER_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "DANIEL_BELLINGER_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "6.5"
+            }
+          }
+        },
+        "receiving_yards-XAVIER_RESTREPO_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-XAVIER_RESTREPO_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-XAVIER_RESTREPO_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "XAVIER_RESTREPO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "XAVIER_RESTREPO_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "5.5"
+            }
+          }
+        },
+        "receiving_yards-XAVIER_RESTREPO_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-XAVIER_RESTREPO_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-XAVIER_RESTREPO_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "XAVIER_RESTREPO_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "XAVIER_RESTREPO_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "5.5"
+            }
+          }
+        },
+        "receiving_yards-CJ_WILLIAMS_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-CJ_WILLIAMS_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-CJ_WILLIAMS_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "CJ_WILLIAMS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CJ_WILLIAMS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-CJ_WILLIAMS_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-CJ_WILLIAMS_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-CJ_WILLIAMS_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "CJ_WILLIAMS_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CJ_WILLIAMS_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-AMEER_ABDULLAH_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-AMEER_ABDULLAH_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-AMEER_ABDULLAH_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "AMEER_ABDULLAH_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "AMEER_ABDULLAH_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-AMEER_ABDULLAH_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-AMEER_ABDULLAH_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-AMEER_ABDULLAH_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "AMEER_ABDULLAH_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "AMEER_ABDULLAH_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "7.5"
+            }
+          }
+        },
+        "receiving_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "7.5"
+            }
+          }
+        },
+        "rushing_yards-AMEER_ABDULLAH_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-AMEER_ABDULLAH_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-AMEER_ABDULLAH_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "AMEER_ABDULLAH_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "AMEER_ABDULLAH_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "18.5"
+            }
+          }
+        },
+        "rushing_yards-AMEER_ABDULLAH_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-AMEER_ABDULLAH_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-AMEER_ABDULLAH_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "AMEER_ABDULLAH_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "AMEER_ABDULLAH_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "18.5"
+            }
+          }
+        },
+        "rushing_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "76.5"
+            }
+          }
+        },
+        "rushing_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-CHRIS_RODRIGUEZ_JR_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "CHRIS_RODRIGUEZ_JR_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {
+            "fanduel": {
+              "lastUpdatedAt": "2026-11-28T18:10:41.318Z",
+              "available": true,
+              "overUnder": "76.5"
+            }
+          }
+        },
+        "receiving_yards-LEQUINT_ALLEN_1_NFL-game-ou-over": {
+          "oddID": "receiving_yards-LEQUINT_ALLEN_1_NFL-game-ou-over",
+          "opposingOddID": "receiving_yards-LEQUINT_ALLEN_1_NFL-game-ou-under",
+          "statID": "receiving_yards",
+          "statEntityID": "LEQUINT_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "LEQUINT_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "receiving_yards-LEQUINT_ALLEN_1_NFL-game-ou-under": {
+          "oddID": "receiving_yards-LEQUINT_ALLEN_1_NFL-game-ou-under",
+          "opposingOddID": "receiving_yards-LEQUINT_ALLEN_1_NFL-game-ou-over",
+          "statID": "receiving_yards",
+          "statEntityID": "LEQUINT_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "LEQUINT_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "rushing_yards-LEQUINT_ALLEN_1_NFL-game-ou-over": {
+          "oddID": "rushing_yards-LEQUINT_ALLEN_1_NFL-game-ou-over",
+          "opposingOddID": "rushing_yards-LEQUINT_ALLEN_1_NFL-game-ou-under",
+          "statID": "rushing_yards",
+          "statEntityID": "LEQUINT_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "over",
+          "playerID": "LEQUINT_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        },
+        "rushing_yards-LEQUINT_ALLEN_1_NFL-game-ou-under": {
+          "oddID": "rushing_yards-LEQUINT_ALLEN_1_NFL-game-ou-under",
+          "opposingOddID": "rushing_yards-LEQUINT_ALLEN_1_NFL-game-ou-over",
+          "statID": "rushing_yards",
+          "statEntityID": "LEQUINT_ALLEN_1_NFL",
+          "periodID": "game",
+          "betTypeID": "ou",
+          "sideID": "under",
+          "playerID": "LEQUINT_ALLEN_1_NFL",
+          "scoringSupported": true,
+          "byBookmaker": {}
+        }
+      }
+    }
+  ]
+}

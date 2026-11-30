@@ -104,7 +104,7 @@ class BetLeg(Base):
             f"status IN ({_sql_in_list(BET_LEG_STATUSES)})",
             name="ck_bet_legs_status",
         ),
-        CheckConstraint("line_snapshot > 0", name="ck_bet_legs_positive_line"),
+        CheckConstraint("line_snapshot >= 0", name="ck_bet_legs_positive_line"),
     )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
