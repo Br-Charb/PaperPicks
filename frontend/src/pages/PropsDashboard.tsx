@@ -1,15 +1,18 @@
-import { useEffect, useReducer, useState } from 'react'
+import { useCallback, useEffect, useReducer, useState } from 'react'
 import { getAvailableProps } from '../api/props'
-import { useAuth } from '../context/useAuth'
-import { boardReducer } from '../utils/propBoard'
 import CategoryFilters from '../components/CategoryFilters'
 import DateSeparator from '../components/DateSeparator'
 import GameSection from '../components/GameSection'
 import Navbar from '../components/Navbar'
 import PredictionSlip from '../components/PredictionSlip'
-import { Category, PickChoice } from '../types'
+import ToastBanner from '../components/ToastBanner'
+import { useAuth } from '../context/useAuth'
+import { Category, PickChoice, ToastMessage } from '../types'
 import { hasKickedOff } from '../utils/kickoff'
+import { boardReducer } from '../utils/propBoard'
 import './PropsDashboard.css'
+
+const MAX_PICKS = 6
 
 interface PropsDashboardProps {
   onNavigate?: (path: string) => void
@@ -23,9 +26,17 @@ function PropsDashboard({ onNavigate }: PropsDashboardProps) {
         <Navbar onNavigate={onNavigate} />
         <main className="board-state">
           <h1>Sign in to view NFL props</h1>
-          <a href="/" onClick={event => {
-            if (onNavigate) { event.preventDefault(); onNavigate('/') }
-          }}>Sign in</a>
+          <a
+            href="/"
+            onClick={(event) => {
+              if (onNavigate) {
+                event.preventDefault()
+                onNavigate('/')
+              }
+            }}
+          >
+            Sign in
+          </a>
         </main>
       </div>
     )
@@ -36,8 +47,14 @@ function PropsDashboard({ onNavigate }: PropsDashboardProps) {
 function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
   const [selectedCategory, setSelectedCategory] = useState<Category>('All')
   const [refreshVersion, setRefreshVersion] = useState(0)
+  const [toast, setToast] = useState<ToastMessage | null>(null)
   const [state, dispatch] = useReducer(boardReducer, undefined, () => ({
-    groups: [], picks: {}, now: Date.now(), loading: true, error: null, notice: null,
+    groups: [],
+    picks: {},
+    now: Date.now(),
+    loading: true,
+    error: null,
+    notice: null,
   }))
   const { groups: propGroups, picks: selectedPicks, now: currentTime } = state
 
@@ -56,12 +73,16 @@ function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
         const groups = await getAvailableProps(controller.signal)
         if (!disposed) dispatch({ type: 'loaded', groups, now: Date.now() })
       } catch (error) {
-        if (!disposed) dispatch({
-          type: 'failed',
-          message: controller.signal.aborted
-            ? 'Loading props timed out. Please try again.'
-            : error instanceof Error ? error.message : 'Could not load props. Please try again.',
-        })
+        if (!disposed) {
+          dispatch({
+            type: 'failed',
+            message: controller.signal.aborted
+              ? 'Loading props timed out. Please try again.'
+              : error instanceof Error
+                ? error.message
+                : 'Could not load props. Please try again.',
+          })
+        }
       } finally {
         window.clearTimeout(timeout)
         inFlight = false
@@ -88,7 +109,23 @@ function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
     return () => window.clearInterval(timer)
   }, [])
 
+  const showToast = useCallback((nextToast: Omit<ToastMessage, 'id'>) => {
+    setToast({ ...nextToast, id: Date.now() })
+  }, [])
+
+  const dismissToast = useCallback(() => {
+    setToast(null)
+  }, [])
+
   function handlePick(propId: string, choice: PickChoice) {
+    if (!selectedPicks[propId] && Object.keys(selectedPicks).length >= MAX_PICKS) {
+      showToast({
+        type: 'warning',
+        title: 'Maximum Picks Reached',
+        message: `You can select up to ${MAX_PICKS} picks per prediction slip.`,
+      })
+      return
+    }
     dispatch({ type: 'pick', id: propId, choice, now: Date.now() })
   }
 
@@ -96,13 +133,20 @@ function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
     dispatch({ type: 'remove', id: propId })
   }
 
-  const allProps = propGroups.flatMap(group => group.games.flatMap(game => game.props))
-  const selectedProps = allProps.filter(prop => selectedPicks[prop.id])
-  const hasVisibleProps = allProps.some(prop => selectedCategory === 'All' || prop.category === selectedCategory)
+  const clearPicks = useCallback(() => {
+    dispatch({ type: 'clear' })
+  }, [])
+
+  const allProps = propGroups.flatMap((group) => group.games.flatMap((game) => game.props))
+  const selectedProps = allProps.filter((prop) => selectedPicks[prop.id])
+  const hasVisibleProps = allProps.some(
+    (prop) => selectedCategory === 'All' || prop.category === selectedCategory,
+  )
 
   return (
     <div className="dashboard-page">
       <Navbar onNavigate={onNavigate} />
+      <ToastBanner toast={toast} onDismiss={dismissToast} />
       <main className="dashboard-layout">
         <section className="props-browser" aria-labelledby="props-title">
           <header className="page-heading">
@@ -111,20 +155,30 @@ function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
             <span>Browse upcoming NFL games and player props. Make your predictions with virtual currency.</span>
           </header>
 
-          <CategoryFilters showLegacyTDs={allProps.some(prop => prop.category === 'TDs')} selected={selectedCategory} onChange={setSelectedCategory} />
+          <CategoryFilters
+            showLegacyTDs={allProps.some((prop) => prop.category === 'TDs')}
+            selected={selectedCategory}
+            onChange={setSelectedCategory}
+          />
 
           {state.notice && <p className="board-state" role="status">{state.notice}</p>}
           {state.error && (
             <div className="board-state board-error" role="alert">
               <p>{state.error}</p>
               {allProps.length > 0 && <p>Showing the last loaded props. Picking is paused until a refresh succeeds.</p>}
-              <button type="button" disabled={state.loading} onClick={() => setRefreshVersion(version => version + 1)}>Try again</button>
+              <button type="button" disabled={state.loading} onClick={() => setRefreshVersion((version) => version + 1)}>
+                Try again
+              </button>
             </div>
           )}
-          {state.loading && allProps.length === 0 && <p className="board-state" role="status">Loading available props…</p>}
+          {state.loading && allProps.length === 0 && (
+            <p className="board-state" role="status">Loading available props…</p>
+          )}
           {!state.loading && !state.error && !hasVisibleProps && (
             <p className="board-state" role="status">
-              {allProps.length === 0 ? 'No open props in the next seven days. Check back soon.' : 'No props in this category. Try another category.'}
+              {allProps.length === 0
+                ? 'No open props in the next seven days. Check back soon.'
+                : 'No props in this category. Try another category.'}
             </p>
           )}
           <div className="prop-sections" aria-busy={state.loading}>
@@ -164,6 +218,8 @@ function AuthenticatedBoard({ onNavigate }: PropsDashboardProps) {
           selectedPicks={selectedPicks}
           onPick={handlePick}
           onRemove={removePick}
+          onClear={clearPicks}
+          onNotify={showToast}
         />
       </main>
     </div>
