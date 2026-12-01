@@ -37,6 +37,13 @@ def test_published_prop_is_open_before_kickoff():
     assert prop.is_open_for_picks(KICKOFF - timedelta(seconds=1))
 
 
+def test_deleted_prop_is_not_open_for_picks():
+    prop = make_prop()
+    prop.is_deleted = True
+
+    assert not prop.is_open_for_picks(KICKOFF - timedelta(seconds=1))
+
+
 @pytest.mark.parametrize("delta", [timedelta(0), timedelta(minutes=1)])
 def test_prop_locks_at_kickoff(delta):
     prop = make_prop()
