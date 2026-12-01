@@ -99,4 +99,14 @@ export interface ToastMessage {
   message: string
 }
 
+export interface LeaderboardEntry {
+  rank: number
+  username: string
+  balance: number
+  is_current_user: boolean
+}
 
+export interface LeaderboardData {
+  entries: LeaderboardEntry[]
+  current_user: LeaderboardEntry
+}

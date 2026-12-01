@@ -4,6 +4,7 @@ import paperPicksLogo from './assets/PaperPicksLogo.png'
 import LoginForm from './components/LoginForm'
 import RegistrationForm from './components/RegistrationForm'
 import { useAuth } from './context/useAuth'
+import LeaderboardPage from './pages/LeaderboardPage'
 import PropsDashboard from './pages/PropsDashboard'
 
 function BrandLogo() {
@@ -98,6 +99,10 @@ function App() {
         <p>Loading PaperPicks...</p>
       </div>
     )
+  }
+
+  if (user && currentPath === '/leaderboard') {
+    return <LeaderboardPage onNavigate={navigate} />
   }
 
   // If authenticated and visiting root/register, show PropsDashboard
