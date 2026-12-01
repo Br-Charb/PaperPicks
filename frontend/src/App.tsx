@@ -109,6 +109,7 @@ function App() {
 
   if (user && currentPath === '/my-bets') {
     return <MyBetsPage key={user.id} onNavigate={navigate} />
+  }
   if (user && currentPath === '/admin') {
     return user.role === 'admin'
       ? <AdminPage onNavigate={navigate} />
