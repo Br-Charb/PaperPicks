@@ -1,6 +1,6 @@
 from alembic import context
 from sqlalchemy import create_engine, pool
-from app.core.config import DATABASE_URL
+from app.core.config import MIGRATION_DATABASE_URL
 from app.db import Base
 import app.models  # Register metadata.
 
@@ -22,7 +22,7 @@ def run(connection):
 
 if context.is_offline_mode():
     context.configure(
-        url=DATABASE_URL,
+        url=MIGRATION_DATABASE_URL,
         target_metadata=target_metadata,
         literal_binds=True,
         dialect_opts={"paramstyle": "named"},
@@ -32,6 +32,6 @@ if context.is_offline_mode():
 elif connection is not None:
     run(connection)
 else:
-    engine = create_engine(DATABASE_URL, poolclass=pool.NullPool)
+    engine = create_engine(MIGRATION_DATABASE_URL, poolclass=pool.NullPool)
     with engine.connect() as connection:
         run(connection)
