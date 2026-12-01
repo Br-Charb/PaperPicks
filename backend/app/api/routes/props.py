@@ -36,6 +36,7 @@ def list_available_props(db: Session = Depends(get_db)):
         .join(Prop.game)
         .options(contains_eager(Prop.game))
         .filter(Game.kickoff_at > now, Game.kickoff_at <= now + VISIBLE_WINDOW)
+        .filter(Prop.is_deleted.is_(False))
         .order_by(Game.kickoff_at, Game.id, Prop.player_name)
         .all()
     )
