@@ -16,6 +16,7 @@ export type BoardAction =
   | { type: 'tick'; now: number }
   | { type: 'pick'; id: string; choice: PickChoice; now: number }
   | { type: 'remove'; id: string }
+  | { type: 'clear' }
 
 export function indexProps(groups: DateGroup[]) {
   return new Map(groups.flatMap(group => group.games.flatMap(game =>
@@ -30,6 +31,9 @@ export function boardReducer(state: BoardState, action: BoardAction): BoardState
     const picks = { ...state.picks }
     delete picks[action.id]
     return { ...state, picks }
+  }
+  if (action.type === 'clear') {
+    return { ...state, picks: {}, notice: null }
   }
   if (action.type === 'pick') {
     const entry = indexProps(state.groups).get(action.id)

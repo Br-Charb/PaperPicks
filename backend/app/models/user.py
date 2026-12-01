@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import CheckConstraint, DateTime, Integer, String, UniqueConstraint
+from sqlalchemy import CheckConstraint, DateTime, Index, Integer, String, UniqueConstraint
 from sqlalchemy import func, text
 from sqlalchemy.orm import Mapped, mapped_column
 
@@ -17,6 +17,8 @@ class User(Base):
             "account_status IN ('active', 'suspended')",
             name="ck_users_account_status",
         ),
+        # Leaderboard: filter by status, sort by balance
+        Index("ix_users_status_balance", "account_status", "balance"),
     )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)

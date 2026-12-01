@@ -327,6 +327,44 @@ def test_settle_prop_bets_rejects_already_settled_prop(test_db_session):
     assert exc_info.value.status_code == 400
 
 
+def test_place_bet_six_picks_uses_10x_and_blocks_seven_picks(client, test_db_session):
+    user, headers = _create_user(test_db_session, balance=1000)
+    props = [
+        _create_prop(
+            test_db_session,
+            player_name=f"Player {i}",
+            line=50.5 + i,
+            kickoff_offset_hours=24 + i,
+        )
+        for i in range(7)
+    ]
+
+    too_many = client.post(
+        "/api/bets",
+        headers=headers,
+        json={
+            "wager": 50,
+            "legs": [{"prop_id": p.id, "pick": "over"} for p in props],
+        },
+    )
+    assert too_many.status_code == 422
+
+    six_pick_res = client.post(
+        "/api/bets",
+        headers=headers,
+        json={
+            "wager": 50,
+            "legs": [{"prop_id": p.id, "pick": "over"} for p in props[:6]],
+        },
+    )
+    assert six_pick_res.status_code == 201
+    data = six_pick_res.json()
+    assert data["bet"]["multiplier"] == 10.0
+    assert data["bet"]["potential_payout"] == 500
+    assert data["balance"] == 950
+    test_db_session.refresh(user)
+    assert user.balance == 950
+
 
 @pytest.mark.parametrize("actual", [7.0, float("nan"), float("inf")])
 def test_push_or_invalid_result_leaves_bet_untouched(test_db_session, actual):

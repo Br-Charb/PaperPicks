@@ -14,7 +14,7 @@ class BetLegCreate(BaseModel):
 
 class BetCreate(BaseModel):
     wager: int = Field(gt=0)
-    legs: list[BetLegCreate] = Field(min_length=1)
+    legs: list[BetLegCreate] = Field(min_length=1, max_length=6)
 
 
 class BetLegResponse(BaseModel):

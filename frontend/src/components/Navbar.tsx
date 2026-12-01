@@ -34,6 +34,7 @@ function Navbar({ onNavigate }: NavbarProps) {
     }
   }
 
+  const onLeaderboard = window.location.pathname === '/leaderboard'
   const currentBalance = user ? user.balance : 10000
   const isZeroBalance = user ? user.balance === 0 : false
 
@@ -46,7 +47,12 @@ function Navbar({ onNavigate }: NavbarProps) {
         </a>
 
         <div className="navbar-links">
-          <a className="navbar-link active" href="/props" aria-current="page">
+          <a
+            className={onLeaderboard ? 'navbar-link' : 'navbar-link active'}
+            href="/props"
+            aria-current={onLeaderboard ? undefined : 'page'}
+            onClick={(e) => handleNav(e, '/props')}
+          >
             Games/Props
           </a>
           <a className="navbar-link" href="#my-bets">
@@ -55,7 +61,12 @@ function Navbar({ onNavigate }: NavbarProps) {
         </div>
 
         <div className="navbar-account">
-          <a className="navbar-link" href="#leaderboard">
+          <a
+            className={onLeaderboard ? 'navbar-link active' : 'navbar-link'}
+            href="/leaderboard"
+            aria-current={onLeaderboard ? 'page' : undefined}
+            onClick={(e) => handleNav(e, '/leaderboard')}
+          >
             Leaderboard
           </a>
 

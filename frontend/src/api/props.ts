@@ -1,7 +1,7 @@
 import type { DateGroup } from '../types'
 import { getAuthHeaders, parseErrorDetail } from './auth'
 
-export async function getAvailableProps(signal: AbortSignal): Promise<DateGroup[]> {
+export async function getAvailableProps(signal?: AbortSignal): Promise<DateGroup[]> {
   const response = await fetch('/api/props', {
     headers: getAuthHeaders(),
     credentials: 'include',
