@@ -81,6 +81,9 @@ export interface BetLegRecord {
   stat_category: string
   matchup: string
   line_snapshot: number
+  actual_value: number | null
+  checked_at: string | null
+  result_reason: string | null
   pick: PickChoice
   status: string
 }

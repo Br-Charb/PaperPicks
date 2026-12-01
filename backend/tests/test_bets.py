@@ -382,3 +382,31 @@ def test_push_or_invalid_result_leaves_bet_untouched(test_db_session, actual):
     assert bet.status == "pending"
     assert prop.status == "published"
     assert user.balance == 400
+
+
+def test_completed_history_filters_before_pagination_and_preserves_snapshot(client, test_db_session):
+    user, headers = _create_user(test_db_session)
+    other, _ = _create_user(test_db_session, username="other", email="other@example.com")
+    prop = _create_prop(test_db_session)
+    completed = []
+    for owner, status in [(user, "won"), (user, "lost"), (user, "cancelled"), (user, "pending"), (other, "won")]:
+        bet, _ = betting_service.place_bet(
+            test_db_session, owner,
+            BetCreate(wager=10, legs=[BetLegCreate(prop_id=prop.id, pick="over")]),
+        )
+        bet.status = status
+        if owner.id == user.id and status != "pending":
+            completed.append(bet.id)
+    prop.line = 300.5
+    test_db_session.commit()
+
+    response = client.get("/api/bets?status=completed&limit=2", headers=headers)
+    assert response.status_code == 200
+    assert [bet["id"] for bet in response.json()] == completed[::-1][:2]
+    assert response.json()[0]["legs"][0]["line_snapshot"] == 275.5
+    second_page = client.get("/api/bets?status=completed&limit=2&offset=2", headers=headers)
+    assert [bet["id"] for bet in second_page.json()] == completed[:1]
+    pending = client.get("/api/bets?status=pending", headers=headers)
+    assert len(pending.json()) == 1
+    assert pending.json()[0]["status"] == "pending"
+    assert client.get("/api/bets?status=invalid", headers=headers).status_code == 422

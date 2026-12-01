@@ -20,7 +20,7 @@ if TYPE_CHECKING:
     from app.models.user import User
 
 BET_STATUSES = ("pending", "won", "lost", "cancelled")
-BET_LEG_STATUSES = ("pending", "won", "lost", "cancelled")
+BET_LEG_STATUSES = ("pending", "won", "lost", "cancelled", "push")
 PICK_CHOICES = ("over", "under")
 MAX_PICKS = 6
 MULTIPLIERS = (1.0, 1.5, 2.0, 2.6, 4.0, 6.0, 10.0)
@@ -128,6 +128,10 @@ class BetLeg(Base):
         default="pending",
         server_default="pending",
     )
+
+    actual_value: Mapped[float | None] = mapped_column(Float)
+    checked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    result_reason: Mapped[str | None] = mapped_column(String(100))
 
     bet: Mapped["Bet"] = relationship(back_populates="legs")
     prop: Mapped["Prop"] = relationship()

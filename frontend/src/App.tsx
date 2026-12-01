@@ -6,6 +6,7 @@ import RegistrationForm from './components/RegistrationForm'
 import { useAuth } from './context/useAuth'
 import AdminPage from './pages/AdminPage'
 import LeaderboardPage from './pages/LeaderboardPage'
+import MyBetsPage from './pages/MyBetsPage'
 import PropsDashboard from './pages/PropsDashboard'
 
 function BrandLogo() {
@@ -106,6 +107,9 @@ function App() {
     return <LeaderboardPage onNavigate={navigate} />
   }
 
+  if (user && currentPath === '/my-bets') {
+    return <MyBetsPage key={user.id} onNavigate={navigate} />
+  }
   if (user && currentPath === '/admin') {
     return user.role === 'admin'
       ? <AdminPage onNavigate={navigate} />
