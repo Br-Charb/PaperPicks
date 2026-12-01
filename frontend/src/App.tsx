@@ -5,6 +5,7 @@ import LoginForm from './components/LoginForm'
 import RegistrationForm from './components/RegistrationForm'
 import { useAuth } from './context/useAuth'
 import LeaderboardPage from './pages/LeaderboardPage'
+import MyBetsPage from './pages/MyBetsPage'
 import PropsDashboard from './pages/PropsDashboard'
 
 function BrandLogo() {
@@ -103,6 +104,10 @@ function App() {
 
   if (user && currentPath === '/leaderboard') {
     return <LeaderboardPage onNavigate={navigate} />
+  }
+
+  if (user && currentPath === '/my-bets') {
+    return <MyBetsPage key={user.id} onNavigate={navigate} />
   }
 
   // If authenticated and visiting root/register, show PropsDashboard
