@@ -4,6 +4,7 @@ import paperPicksLogo from './assets/PaperPicksLogo.png'
 import LoginForm from './components/LoginForm'
 import RegistrationForm from './components/RegistrationForm'
 import { useAuth } from './context/useAuth'
+import AdminPage from './pages/AdminPage'
 import LeaderboardPage from './pages/LeaderboardPage'
 import MyBetsPage from './pages/MyBetsPage'
 import PropsDashboard from './pages/PropsDashboard'
@@ -108,6 +109,10 @@ function App() {
 
   if (user && currentPath === '/my-bets') {
     return <MyBetsPage key={user.id} onNavigate={navigate} />
+  if (user && currentPath === '/admin') {
+    return user.role === 'admin'
+      ? <AdminPage onNavigate={navigate} />
+      : <PropsDashboard onNavigate={navigate} />
   }
 
   // If authenticated and visiting root/register, show PropsDashboard

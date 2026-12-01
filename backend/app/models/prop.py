@@ -103,13 +103,17 @@ class Prop(Base):
     import_disabled: Mapped[bool] = mapped_column(
         Boolean, default=False, server_default=false()
     )
+    is_deleted: Mapped[bool] = mapped_column(
+        Boolean, nullable=False, default=False, server_default=false()
+    )
 
     game: Mapped["Game"] = relationship(back_populates="props")
 
     def is_open_for_picks(self, now: datetime | None = None) -> bool:
         """Whether picks are allowed: published, game scheduled, before kickoff."""
         return (
-            self.status == "published"
+            not self.is_deleted
+            and self.status == "published"
             and (
                 not self.provider_key
                 or (

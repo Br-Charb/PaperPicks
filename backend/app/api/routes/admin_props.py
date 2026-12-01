@@ -49,6 +49,12 @@ def create_prop(prop_data: PropCreate, db: Session = Depends(get_db)):
     return new_prop
 
 
+@router.get("", response_model=list[PropResponse])
+def list_admin_props(db: Session = Depends(get_db)):
+    """Lists all props, including props hidden by admins."""
+    return db.query(Prop).order_by(Prop.created_at.desc(), Prop.id.desc()).all()
+
+
 @router.post("/{prop_id}/publish", response_model=PropResponse)
 def publish_prop(prop_id: int, db: Session = Depends(get_db)):
     """Publishes a draft prop."""
@@ -73,20 +79,40 @@ def publish_prop(prop_id: int, db: Session = Depends(get_db)):
 
 @router.delete("/{prop_id}", status_code=status.HTTP_204_NO_CONTENT)
 def delete_prop(prop_id: int, db: Session = Depends(get_db)):
-    """Deletes a draft prop."""
+    """Hides a prop from the public board without removing its betting history."""
     prop = db.get(Prop, prop_id)
     if prop is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Prop not found",
         )
-    # Drafts have no bets; task 1.4's bets FK to props should use ondelete="RESTRICT"
-    if prop.status != "draft":
+    if prop.is_deleted:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail="Only draft props can be deleted",
+            detail="Prop is already deleted",
         )
 
-    db.delete(prop)
+    prop.is_deleted = True
     db.commit()
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.post("/{prop_id}/restore", response_model=PropResponse)
+def restore_prop(prop_id: int, db: Session = Depends(get_db)):
+    """Restores a hidden prop to its previous status."""
+    prop = db.get(Prop, prop_id)
+    if prop is None:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="Prop not found",
+        )
+    if not prop.is_deleted:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT,
+            detail="Prop is not deleted",
+        )
+
+    prop.is_deleted = False
+    db.commit()
+    db.refresh(prop)
+    return prop

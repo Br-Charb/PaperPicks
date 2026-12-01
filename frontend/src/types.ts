@@ -35,6 +35,17 @@ export interface User {
   created_at: string
 }
 
+export interface PropRecord {
+  id: number
+  game_id: number
+  player_name: string
+  stat_category: string
+  line: number
+  status: string
+  is_deleted: boolean
+  created_at: string
+}
+
 export interface TokenResponse {
   access_token: string
   token_type: string

@@ -36,6 +36,7 @@ function Navbar({ onNavigate }: NavbarProps) {
 
   const onLeaderboard = window.location.pathname === '/leaderboard'
   const onMyBets = window.location.pathname === '/my-bets'
+  const onAdmin = window.location.pathname === '/admin'
   const currentBalance = user ? user.balance : 10000
   const isZeroBalance = user ? user.balance === 0 : false
 
@@ -75,6 +76,16 @@ function Navbar({ onNavigate }: NavbarProps) {
           >
             Leaderboard
           </a>
+          {user?.role === 'admin' && (
+            <a
+              className={onAdmin ? 'navbar-link active' : 'navbar-link'}
+              href="/admin"
+              aria-current={onAdmin ? 'page' : undefined}
+              onClick={(e) => handleNav(e, '/admin')}
+            >
+              Admin
+            </a>
+          )}
 
           {user ? (
             <button
