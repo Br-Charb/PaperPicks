@@ -1,7 +1,7 @@
 """Local presentation demo using saved API results, never the configured app DB.
 
 Run python -m tests.demo_settlement, then repeat with --settle after viewing
-Pending bets. Use --database with a new file path to start a fresh demo.
+pending bets. Use --database with a new file path to start a fresh demo.
 """
 import argparse
 import json
