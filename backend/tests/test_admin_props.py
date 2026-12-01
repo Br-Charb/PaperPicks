@@ -220,25 +220,28 @@ def test_prop_routes_reject_members(client, test_db_session, path):
     assert test_db_session.query(Prop).one().status == "draft"
 
 
-def test_admin_can_delete_draft_prop(admin_client, test_db_session):
-    prop = add_prop(test_db_session, add_game(test_db_session))
+@pytest.mark.parametrize(
+    "prop_status", ["draft", "published", "locked", "settled", "cancelled"]
+)
+def test_admin_can_delete_and_restore_prop(admin_client, test_db_session, prop_status):
+    prop = add_prop(test_db_session, add_game(test_db_session), status=prop_status)
 
     res = admin_client.delete(f"/api/admin/props/{prop.id}")
 
     assert res.status_code == 204
     assert res.content == b""
-    assert test_db_session.query(Prop).count() == 0
-
-
-@pytest.mark.parametrize("prop_status", ["published", "locked", "settled", "cancelled"])
-def test_delete_non_draft_prop_returns_409(admin_client, test_db_session, prop_status):
-    prop = add_prop(test_db_session, add_game(test_db_session), status=prop_status)
-
-    res = admin_client.delete(f"/api/admin/props/{prop.id}")
-
-    assert res.status_code == 409
-    assert res.json()["detail"] == "Only draft props can be deleted"
+    test_db_session.refresh(prop)
+    assert prop.is_deleted is True
     assert test_db_session.query(Prop).count() == 1
+
+
+    res = admin_client.post(f"/api/admin/props/{prop.id}/restore")
+
+    assert res.status_code == 200
+    assert res.json()["is_deleted"] is False
+    assert res.json()["status"] == prop_status
+    test_db_session.refresh(prop)
+    assert prop.is_deleted is False
 
 
 def test_delete_missing_prop_returns_404(admin_client):
@@ -255,10 +258,103 @@ def test_delete_prop_requires_login(client):
 
 
 def test_delete_prop_rejects_members(client, test_db_session):
-    add_prop(test_db_session, add_game(test_db_session))
+    prop = add_prop(test_db_session, add_game(test_db_session))
     login_as(client, test_db_session, "member")
 
-    res = client.delete("/api/admin/props/1")
+    res = client.delete(f"/api/admin/props/{prop.id}")
 
     assert res.status_code == 403
-    assert test_db_session.query(Prop).count() == 1
+    test_db_session.refresh(prop)
+    assert prop.is_deleted is False
+
+
+def test_admin_prop_list_includes_deleted_props(admin_client, test_db_session):
+    prop = add_prop(test_db_session, add_game(test_db_session))
+    prop.is_deleted = True
+    test_db_session.commit()
+
+    res = admin_client.get("/api/admin/props")
+
+    assert res.status_code == 200
+    assert len(res.json()) == 1
+    assert res.json()[0]["id"] == prop.id
+    assert res.json()[0]["is_deleted"] is True
+
+
+def test_admin_can_ban_and_unban_player(admin_client, test_db_session):
+    player = User(
+        username="player",
+        email="player@example.com",
+        hashed_password="password",
+        role="member",
+        account_status="active",
+    )
+    test_db_session.add(player)
+    test_db_session.commit()
+
+    res = admin_client.post(f"/api/admin/users/{player.id}/ban")
+
+    assert res.status_code == 200
+    assert res.json()["account_status"] == "suspended"
+    test_db_session.refresh(player)
+    assert player.account_status == "suspended"
+
+    res = admin_client.post(f"/api/admin/users/{player.id}/unban")
+
+    assert res.status_code == 200
+    assert res.json()["account_status"] == "active"
+    test_db_session.refresh(player)
+    assert player.account_status == "active"
+
+
+def test_admin_player_list_excludes_admin_accounts(admin_client, test_db_session):
+    test_db_session.add(
+        User(
+            username="player",
+            email="player@example.com",
+            hashed_password="password",
+            role="member",
+        )
+    )
+    test_db_session.commit()
+
+    res = admin_client.get("/api/admin/users")
+
+    assert res.status_code == 200
+    assert [user["username"] for user in res.json()] == ["player"]
+
+
+def test_admin_cannot_ban_another_admin(admin_client, test_db_session):
+    other_admin = User(
+        username="other_admin",
+        email="other-admin@example.com",
+        hashed_password="password",
+        role="admin",
+    )
+    test_db_session.add(other_admin)
+    test_db_session.commit()
+
+    res = admin_client.post(f"/api/admin/users/{other_admin.id}/ban")
+
+    assert res.status_code == 404
+    test_db_session.refresh(other_admin)
+    assert other_admin.account_status == "active"
+
+
+@pytest.mark.parametrize(
+    ("method", "path"),
+    [
+        ("get", "/api/admin/props"),
+        ("get", "/api/admin/users"),
+        ("post", "/api/admin/props/1/restore"),
+        ("post", "/api/admin/users/1/ban"),
+        ("post", "/api/admin/users/1/unban"),
+    ],
+)
+def test_admin_management_routes_require_admin(client, test_db_session, method, path):
+    response = getattr(client, method)(path)
+    assert response.status_code == 401
+
+    login_as(client, test_db_session, "member")
+    response = getattr(client, method)(path)
+    assert response.status_code == 403

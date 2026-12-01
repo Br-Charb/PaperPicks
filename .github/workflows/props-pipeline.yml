@@ -1,0 +1,93 @@
+name: Props pipeline
+
+on:
+  schedule:
+    # After Sunday, Monday, and Thursday night games (Eastern time).
+    - cron: '0 2 * * 1,2,5'
+      timezone: America/New_York
+    # Retry results that were not confirmed during the overnight run.
+    - cron: '0 8 * * 1,2,5'
+      timezone: America/New_York
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Choose which job to run
+        required: true
+        type: choice
+        options:
+          - both
+          - import_props
+          - check_results
+      apply:
+        description: Save changes (leave unchecked to preview)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: props-pipeline
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      DEBUG: 'False'
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SPORTSGAMEODDS_API_KEY: ${{ secrets.SPORTSGAMEODDS_API_KEY }}
+      PIPELINE_OPERATION: ${{ inputs.operation }}
+      PIPELINE_APPLY: ${{ inputs.apply }}
+      PIPELINE_EVENT: ${{ github.event_name }}
+      PIPELINE_SCHEDULE: ${{ github.event.schedule }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check configuration
+        run: |
+          if [ -z "$DATABASE_URL" ] || [ -z "$SPORTSGAMEODDS_API_KEY" ]; then
+            echo "Set the DATABASE_URL and SPORTSGAMEODDS_API_KEY repository secrets first."
+            exit 1
+          fi
+          case "$DATABASE_URL" in
+            postgresql://*|postgresql+psycopg2://*) ;;
+            *) echo "Use the shared hosted PostgreSQL database, not a runner-local database."; exit 1 ;;
+          esac
+      - name: Install dependencies
+        run: |
+          python -m pip install uv
+          uv sync --locked
+      - name: Run pipeline
+        run: |
+          if [ "$PIPELINE_EVENT" = "schedule" ]; then
+            PIPELINE_APPLY=true
+            if [ "$PIPELINE_SCHEDULE" = '0 8 * * 1,2,5' ]; then
+              PIPELINE_OPERATION=check_results
+            else
+              PIPELINE_OPERATION=both
+            fi
+          fi
+          case "$PIPELINE_OPERATION" in
+            both|import_props|check_results) ;;
+            *) echo "Unknown operation"; exit 1 ;;
+          esac
+          args=()
+          if [ "$PIPELINE_APPLY" = "true" ]; then
+            args+=(--apply)
+          fi
+          pipeline_failed=0
+          if [ "$PIPELINE_OPERATION" = both ] || [ "$PIPELINE_OPERATION" = import_props ]; then
+            uv run --locked python -m app.cli.import_props "${args[@]}" || pipeline_failed=1
+          fi
+          # Still check results if importing props fails.
+          if [ "$PIPELINE_OPERATION" = both ] || [ "$PIPELINE_OPERATION" = check_results ]; then
+            uv run --locked python -m app.cli.check_results "${args[@]}" || pipeline_failed=1
+          fi
+          exit "$pipeline_failed"

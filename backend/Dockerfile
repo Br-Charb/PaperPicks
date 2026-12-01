@@ -6,6 +6,8 @@ WORKDIR /backend
 RUN pip install --no-cache-dir uv
 COPY pyproject.toml ./
 COPY app/ ./app/
+COPY alembic.ini ./
+COPY migrations/ ./migrations/
 
 ARG DEV=false
 RUN if [ "$DEV" = "true" ]; then uv pip install --system -e ".[dev]"; else uv pip install --system .; fi
