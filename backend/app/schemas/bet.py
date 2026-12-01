@@ -25,7 +25,10 @@ class BetLegResponse(BaseModel):
     matchup: str
     line_snapshot: float
     pick: PickChoice
-    status: BetStatus
+    status: BetStatus | Literal["push"]
+    actual_value: float | None = None
+    checked_at: datetime | None = None
+    result_reason: str | None = None
 
     model_config = ConfigDict(from_attributes=True)
 

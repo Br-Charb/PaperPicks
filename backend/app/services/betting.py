@@ -21,6 +21,9 @@ def serialize_bet(bet: Bet) -> BetResponse:
             line_snapshot=leg.line_snapshot,
             pick=leg.pick,
             status=leg.status,
+            actual_value=leg.actual_value,
+            checked_at=leg.checked_at,
+            result_reason=leg.result_reason,
         )
         for leg in bet.legs
     ]
@@ -140,7 +143,9 @@ def get_user_bets(
         )
         .filter(Bet.user_id == user_id)
     )
-    if status_filter is not None:
+    if status_filter == "completed":
+        query = query.filter(Bet.status.in_(("won", "lost", "cancelled")))
+    elif status_filter is not None:
         query = query.filter(Bet.status == status_filter)
 
     return (

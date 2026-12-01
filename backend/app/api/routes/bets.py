@@ -1,3 +1,5 @@
+from typing import Literal
+
 from fastapi import APIRouter, Depends, Query, status
 from sqlalchemy.orm import Session
 
@@ -30,7 +32,7 @@ def submit_bet_slip(
 
 @router.get("", response_model=list[BetResponse], status_code=status.HTTP_200_OK)
 def list_user_bets(
-    bet_status: BetStatus | None = Query(default=None, alias="status"),
+    bet_status: BetStatus | Literal["completed"] | None = Query(default=None, alias="status"),
     limit: int = Query(default=50, ge=1, le=100),
     offset: int = Query(default=0, ge=0),
     current_user: User = Depends(get_current_user),
